@@ -59,6 +59,14 @@ def read_cards(frame: np.ndarray) -> list[str]:
     found: list[str] = []
 
     def collect(img):
+        # 小图标/小字先放大 2 倍再 OCR，识别率明显更好
+        try:
+            from PIL import Image
+            hh, ww = img.shape[:2]
+            if hh and ww:
+                img = np.asarray(Image.fromarray(img).resize((ww * 2, hh * 2), Image.LANCZOS))
+        except Exception:
+            pass
         for item in read(img):
             name = match_augment(item["text"])
             if name and name not in found:
