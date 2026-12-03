@@ -29,7 +29,7 @@ def main() -> None:
         print("OCR 不可用，跳过（环境没装 rapidocr）")
         raise SystemExit(3)
     best = []
-    for name in ("cards_full.jpg", "frame_252.jpg"):
+    for name in ("cards_20.jpg", "cards_249.jpg", "cards_full.jpg", "frame_252.jpg"):
         path = ROOT / "tests" / "fixtures" / name
         if not path.exists():
             continue
