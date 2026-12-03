@@ -394,6 +394,36 @@ class TestLLM(unittest.TestCase):
                 os.environ["DEEPSEEK_API_KEY"] = old_env
 
 
+class TestOcrPipeline(unittest.TestCase):
+    def test_cards_with_fake_reader(self):
+        import numpy as np
+        from advisor.vision import ocr
+        old = ocr.read
+        try:
+            ocr.read = lambda img: [{"text": "珠光护手", "score": 0.9, "box": [(0, 0)]},
+                                    {"text": "回归基本功", "score": 0.9, "box": [(0, 0)]},
+                                    {"text": "暴击律动", "score": 0.9, "box": [(0, 0)]}]
+            names = ocr.read_cards(np.zeros((360, 640, 3), dtype=np.uint8))
+            self.assertTrue(names)
+        finally:
+            ocr.read = old
+
+    def test_loading_pipeline_fake(self):
+        import numpy as np
+        from advisor.vision import pipeline
+        frame = np.zeros((360, 640, 3), dtype=np.uint8)
+        blocks = []
+        names = ["疾风剑豪", "德玛西亚之力", "光辉女郎", "虚空之女", "殇之木乃伊",
+                 "影流之主", "卡牌大师", "祖安狂人", "河流之王", "探险家"]
+        for i, n in enumerate(names):
+            y = 50 if i < 5 else 200
+            x = 50 + (i % 5) * 100
+            blocks.append({"text": n, "box": [(x, y), (x + 40, y), (x + 40, y + 30), (x, y + 30)]})
+        res = pipeline.scan_loading(frame, reader=lambda f: blocks)
+        self.assertTrue(res["ok"])
+        self.assertEqual(len(res["allies"]), 5)
+
+
 class TestLayout(unittest.TestCase):
     def test_scaling_across_resolutions(self):
         from advisor.vision import layout as L
