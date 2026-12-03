@@ -64,8 +64,21 @@ def read_cards(frame: np.ndarray) -> list[str]:
             if name and name not in found:
                 found.append(name)
 
+    # 优先用卡片边框定位（和版式检测同一套），分辨率无关
+    ranges = []
+    try:
+        from . import screens
+        edges = screens._card_edges(frame.astype(np.float32))
+        if len(edges) == 6:
+            for i in range(0, 6, 2):
+                ranges.append((edges[i][0], edges[i + 1][1]))
+    except Exception:
+        ranges = []
+    if ranges:
+        for x0, x1 in ranges:
+            collect(frame[int(0.50 * h):int(0.72 * h), max(0, x0):min(w, x1)])
     # 三张卡的横向中心（比例）：左/中/右；名字条在卡片下半部
-    for cx in (0.275, 0.5, 0.725):
+    for cx in ([0.275, 0.5, 0.725] if not ranges else []):
         x0, x1 = int((cx - 0.11) * w), int((cx + 0.11) * w)
         collect(frame[int(0.52 * h):int(0.70 * h), max(0, x0):min(w, x1)])
     if len(found) < 3:
