@@ -2,7 +2,10 @@
 
 > **2.0 已更新**（2026-12-03）。本版本包含：OCR 自动识别（三选一 / 读条 / 选人）、悬浮窗（半透明/缩放/拖动/穿透）、
 > 实时重算、整局路线、马评级、时间轴与赛后复盘（翻盘点/功臣/罪人/背锅人/胜率曲线）、启动密码、Windows 单文件包（无需 Python）。
-> 构建产物见 [Releases](https://github.com/STR00X001/hextech-advisor/releases)。
+> **下载**：[Releases · v2.0](https://github.com/STR00X001/hextech-advisor/releases/tag/v2.0)
+> （`HextechAdvisor-windows.zip`，约 123MB，解压后双击 `HextechAdvisor.exe`，目标机器无需 Python）。
+>
+> 已知边界：读条/选人界面的区域标定还需要真机截图校准；对面装备图标哈希、悬停 tooltip 识别属于 2.1 计划。
 
 # 海克斯大乱斗出装助手（纯视觉触发）
 
