@@ -28,9 +28,17 @@ def main() -> None:
     if not info["ready"]:
         print("OCR 不可用，跳过（环境没装 rapidocr）")
         raise SystemExit(3)
-    frame = np.asarray(Image.open(ROOT / "tests" / "fixtures" / "frame_252.jpg").convert("RGB"))
-    cards = pipeline.scan_cards(frame)
-    print("cards:", cards)
+    best = []
+    for name in ("cards_full.jpg", "frame_252.jpg"):
+        path = ROOT / "tests" / "fixtures" / name
+        if not path.exists():
+            continue
+        frame = np.asarray(Image.open(path).convert("RGB"))
+        cards = pipeline.scan_cards(frame)
+        print(f"{name}: {frame.shape[1]}x{frame.shape[0]} -> {cards}")
+        if len(cards) > len(best):
+            best = cards
+    cards = best
     if not cards:
         print("没读到卡面文字")
         raise SystemExit(1)

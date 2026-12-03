@@ -99,7 +99,8 @@ class Watcher(threading.Thread):
                 kind = "dead" if state.features.get("purple", 0) >= 0.30 else "shop"
             if kind != self.prev_kind and kind in ("cards", "loading", "champselect") and ocr.available():
                 try:
-                    self.q.put(("ocr", pipeline.scan(frame, kind)))
+                    full = capture.grab(max_width=1280) or frame   # OCR 用高分辨率帧
+                    self.q.put(("ocr", pipeline.scan(full, kind)))
                 except Exception:
                     pass
             if kind != self.prev_kind:
