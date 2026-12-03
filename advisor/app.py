@@ -306,8 +306,30 @@ class App:
         self.root.mainloop()
 
 
+def _ask_password() -> bool:
+    """启动密码：三次机会，取消/失败直接退出。"""
+    import tkinter as tk
+    from tkinter import messagebox, simpledialog
+    from . import auth
+    root = tk.Tk()
+    root.withdraw()
+    try:
+        for _ in range(3):
+            pwd = simpledialog.askstring("海克斯助手", "请输入密码：", show="*", parent=root)
+            if pwd is None:
+                return False
+            if auth.verify(pwd):
+                return True
+            messagebox.showerror("海克斯助手", "密码不对，再试一次", parent=root)
+        return False
+    finally:
+        root.destroy()
+
+
 def main() -> None:
     try:
+        if not _ask_password():
+            return
         App().run()
     except tk.TclError as e:
         print(f"没有可用的图形界面：{e}\n在无桌面环境里请用 `python run.py demo` 或 `selftest`。")

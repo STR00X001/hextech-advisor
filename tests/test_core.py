@@ -352,6 +352,19 @@ class TestAudit(unittest.TestCase):
         self.assertEqual(res["forbidden"], [], audit.format_report(res))
 
 
+class TestAuth(unittest.TestCase):
+    def test_password(self):
+        from advisor import auth
+        self.assertTrue(auth.verify("1156500645"))
+        self.assertFalse(auth.verify("0000"))
+        self.assertFalse(auth.verify(""))
+
+    def test_hash_not_plaintext(self):
+        from advisor import auth
+        raw = open(auth.__file__, encoding="utf-8").read()
+        self.assertNotIn("1156500645", raw)
+
+
 class TestLLM(unittest.TestCase):
     def test_toggle_persists(self):
         import tempfile, pathlib
