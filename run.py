@@ -8,10 +8,21 @@
 """
 import sys
 
+
+def _utf8() -> None:
+    """Windows 控制台默认 cp1252，打印中文会炸；统一改 UTF-8。"""
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
+
+
 from advisor import cli
 
 
 def main() -> None:
+    _utf8()
     cmd = sys.argv[1] if len(sys.argv) > 1 else "gui"
     if cmd == "gui":
         from advisor import app

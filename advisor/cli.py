@@ -154,6 +154,12 @@ def selftest() -> None:
 
 
 def main(argv: list[str] | None = None) -> None:
+    import sys
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
     ap = argparse.ArgumentParser(prog="advisor")
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("demo", help="跑一个固定的示例对局并打印推荐")
