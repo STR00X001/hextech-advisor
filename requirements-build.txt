@@ -1,0 +1,2 @@
+pyinstaller>=6.6
+rapidocr-onnxruntime>=1.3

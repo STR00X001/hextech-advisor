@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+data/raw/
+data/raw_aramhex/
+data/effects.json
+*.log

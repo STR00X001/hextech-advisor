@@ -1,0 +1,5 @@
+# 运行必需
+numpy>=1.24
+pillow>=9.0
+# Windows 上截屏更快更稳（可选，没有就用 Pillow 的 ImageGrab）
+mss>=9.0 ; sys_platform == "win32"

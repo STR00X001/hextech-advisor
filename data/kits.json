@@ -1,0 +1,5642 @@
+{
+ "Aatrox": {
+  "Q": {
+   "base": 446.25,
+   "ad_ratio": 5.7375,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Non-Minion Sweetspot Damage",
+   "cooldown": 14,
+   "name": "The Darkin Blade"
+  },
+  "W": {
+   "base": 140.0,
+   "ad_ratio": 0.8,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Minion Damage",
+   "cooldown": 20,
+   "name": "Infernal Chains"
+  }
+ },
+ "Ahri": {
+  "Q": {
+   "base": 280.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "OTHER_DAMAGE",
+   "attr": "Total Mixed Damage",
+   "cooldown": 7,
+   "name": "Orb of Deception"
+  },
+  "W": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Increased Initial Flame Minion Damage",
+   "cooldown": 10,
+   "name": "Fox-Fire"
+  },
+  "E": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.85,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Charm"
+  },
+  "R": {
+   "base": 120.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.35,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 140,
+   "name": "Spirit Rush"
+  }
+ },
+ "Akali": {
+  "Q": {
+   "base": 145.0,
+   "ad_ratio": 0.65,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 1.5,
+   "name": "Five Point Strike"
+  },
+  "E": {
+   "base": 350.0,
+   "ad_ratio": 1.0,
+   "ap_ratio": 1.1,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 16,
+   "name": "Shuriken Flip"
+  },
+  "R": {
+   "base": 630.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Magic Damage",
+   "cooldown": 120,
+   "name": "Perfect Execution"
+  }
+ },
+ "Akshan": {
+  "Q": {
+   "base": 170.0,
+   "ad_ratio": 1.6,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 8,
+   "name": "Avengerang"
+  },
+  "E": {
+   "base": 75.0,
+   "ad_ratio": 0.15,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage per Shot",
+   "cooldown": 18,
+   "name": "Heroic Swing"
+  },
+  "R": {
+   "base": 0.2,
+   "ad_ratio": 3.15,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Damage to target on 67% missing hp",
+   "cooldown": 100,
+   "name": "Comeuppance"
+  }
+ },
+ "Alistar": {
+  "Q": {
+   "base": 220.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 14,
+   "name": "Pulverize"
+  },
+  "W": {
+   "base": 275.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 14,
+   "name": "Headbutt"
+  },
+  "E": {
+   "base": 200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 12,
+   "name": "Trample"
+  }
+ },
+ "Ambessa": {
+  "Q": {
+   "base": 150.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.96,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Increased Physical Damage",
+   "cooldown": 0.0,
+   "name": "Sundering Slam"
+  },
+  "W": {
+   "base": 225.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.75,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Increased Physical Damage",
+   "cooldown": 18,
+   "name": "Repudiation"
+  },
+  "E": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.2,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 13,
+   "name": "Lacerate"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.8,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 130,
+   "name": "Public Execution"
+  }
+ },
+ "Amumu": {
+  "Q": {
+   "base": 170.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.85,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 3,
+   "name": "Bandage Toss"
+  },
+  "W": {
+   "base": 5.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.01,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage Per Tick",
+   "cooldown": 1,
+   "name": "Despair"
+  },
+  "E": {
+   "base": 185.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 9,
+   "name": "Tantrum"
+  },
+  "R": {
+   "base": 400.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 150,
+   "name": "Curse of the Sad Mummy"
+  }
+ },
+ "Anivia": {
+  "Q": {
+   "base": 330.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 12,
+   "name": "Flash Frost"
+  },
+  "E": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.1,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Enhanced Damage",
+   "cooldown": 4,
+   "name": "Frostbite"
+  },
+  "R": {
+   "base": 90.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.1875,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Empowered Damage per Tick",
+   "cooldown": 4,
+   "name": "Glacial Storm"
+  }
+ },
+ "Annie": {
+  "Q": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 4,
+   "name": "Disintegrate"
+  },
+  "W": {
+   "base": 250.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 7,
+   "name": "Incinerate"
+  },
+  "E": {
+   "base": 65.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Molten Shield"
+  },
+  "R": {
+   "base": 400.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.75,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Initial Magic Damage",
+   "cooldown": 130,
+   "name": "Summon: Tibbers"
+  }
+ },
+ "Ashe": {
+  "W": {
+   "base": 200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.1,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 18,
+   "name": "Volley"
+  },
+  "R": {
+   "base": 600.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.2,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 100,
+   "name": "Enchanted Crystal Arrow"
+  }
+ },
+ "AurelionSol": {
+  "Q": {
+   "base": 292.5,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.7875,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Maximum Magic Damage",
+   "cooldown": 3,
+   "name": "Breath of Light"
+  },
+  "E": {
+   "base": 150.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 12,
+   "name": "Singularity"
+  },
+  "R": {
+   "base": 437.5,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9375,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Empowered Magic Damage",
+   "cooldown": 0.0,
+   "name": "The Skies Descend"
+  }
+ },
+ "Aurora": {
+  "Q": {
+   "base": 217.5,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Magic Damage",
+   "cooldown": 9,
+   "name": "Twofold Hex"
+  },
+  "E": {
+   "base": 230.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 15,
+   "name": "The Weirding"
+  },
+  "R": {
+   "base": 375.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 140,
+   "name": "Between Worlds"
+  }
+ },
+ "Azir": {
+  "Q": {
+   "base": 140.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.35,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 14,
+   "name": "Conquering Sands"
+  },
+  "W": {
+   "base": 155.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.65,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 1.5,
+   "name": "Arise!"
+  },
+  "E": {
+   "base": 220.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 22,
+   "name": "Shifting Sands"
+  },
+  "R": {
+   "base": 600.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.75,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 120,
+   "name": "Emperor's Divide"
+  }
+ },
+ "Bard": {
+  "Q": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 11,
+   "name": "Cosmic Binding"
+  }
+ },
+ "Belveth": {
+  "Q": {
+   "base": 115.0,
+   "ad_ratio": 1.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Monster Damage",
+   "cooldown": 1,
+   "name": "Void Surge"
+  },
+  "W": {
+   "base": 230.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.25,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Above and Below"
+  },
+  "E": {
+   "base": 60.0,
+   "ad_ratio": 0.48,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Monster Damage per hit",
+   "cooldown": 20,
+   "name": "Royal Maelstrom"
+  },
+  "R": {
+   "base": 250.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "TRUE_DAMAGE",
+   "attr": "True Damage",
+   "cooldown": 1,
+   "name": "Endless Banquet"
+  }
+ },
+ "Blitzcrank": {
+  "Q": {
+   "base": 310.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.2,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 20,
+   "name": "Rocket Grab"
+  },
+  "R": {
+   "base": 525.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 60,
+   "name": "Static Field"
+  }
+ },
+ "Brand": {
+  "Q": {
+   "base": 190.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.65,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 8,
+   "name": "Sear"
+  },
+  "W": {
+   "base": 318.75,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.75,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Increased Damage",
+   "cooldown": 10,
+   "name": "Pillar of Flame"
+  },
+  "E": {
+   "base": 155.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 13,
+   "name": "Conflagration"
+  },
+  "R": {
+   "base": 750.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.75,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Single-Target Damage",
+   "cooldown": 110,
+   "name": "Pyroclasm"
+  }
+ },
+ "Braum": {
+  "Q": {
+   "base": 275.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 8,
+   "name": "Winter's Bite"
+  },
+  "R": {
+   "base": 450.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 120,
+   "name": "Glacial Fissure"
+  }
+ },
+ "Briar": {
+  "Q": {
+   "base": 180.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.8,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 13,
+   "name": "Head Rush"
+  },
+  "W": {
+   "base": 71.5,
+   "ad_ratio": 0.055,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.099,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Non-Champion Bonus Damage",
+   "cooldown": 0.0,
+   "name": "Snack Attack"
+  },
+  "E": {
+   "base": 660.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 3.4,
+   "bonus_ad_ratio": 3.4,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 16,
+   "name": "Chilling Scream"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.2,
+   "bonus_ad_ratio": 0.5,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 120,
+   "name": "Certain Death"
+  }
+ },
+ "Caitlyn": {
+  "Q": {
+   "base": 210.0,
+   "ad_ratio": 2.05,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 10,
+   "name": "Piltover Peacemaker"
+  },
+  "W": {
+   "base": 215.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.3,
+   "damage_type": "",
+   "attr": "Headshot Damage Increase",
+   "cooldown": 0.5,
+   "name": "Yordle Snap Trap"
+  },
+  "E": {
+   "base": 280.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 16,
+   "name": "90 Caliber Net"
+  },
+  "R": {
+   "base": 650.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical damage",
+   "cooldown": 90,
+   "name": "Ace in the Hole"
+  }
+ },
+ "Camille": {
+  "W": {
+   "base": 150.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.6,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 17,
+   "name": "Tactical Sweep"
+  },
+  "E": {
+   "base": 180.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.75,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 0.0,
+   "name": "Wall Dive"
+  }
+ },
+ "Cassiopeia": {
+  "Q": {
+   "base": 215.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.65,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 3.5,
+   "name": "Noxious Blast"
+  },
+  "W": {
+   "base": 200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 24,
+   "name": "Miasma"
+  },
+  "E": {
+   "base": 220.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.65,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Enhanced Damage",
+   "cooldown": 0.75,
+   "name": "Twin Fang"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 120,
+   "name": "Petrifying Gaze"
+  }
+ },
+ "Chogath": {
+  "Q": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic damage",
+   "cooldown": 6,
+   "name": "Rupture"
+  },
+  "W": {
+   "base": 280.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic damage",
+   "cooldown": 11,
+   "name": "Feral Scream"
+  },
+  "E": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 8,
+   "name": "Vorpal Spikes"
+  },
+  "R": {
+   "base": 1200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "TRUE_DAMAGE",
+   "attr": "Non-Champion True Damage",
+   "cooldown": 80,
+   "name": "Feast"
+  }
+ },
+ "Corki": {
+  "Q": {
+   "base": 250.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 1.3,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 9,
+   "name": "Phosphorus Bomb"
+  },
+  "W": {
+   "base": 500.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.5,
+   "bonus_ad_ratio": 2.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 20,
+   "name": "Valkyrie"
+  },
+  "E": {
+   "base": 280.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 2.4,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 12,
+   "name": "Gatling Gun"
+  },
+  "R": {
+   "base": 500.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.7,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Big One Physical Damage",
+   "cooldown": 2,
+   "name": "Missile Barrage"
+  }
+ },
+ "Darius": {
+  "Q": {
+   "base": 170.0,
+   "ad_ratio": 1.4,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage (Blade)",
+   "cooldown": 9,
+   "name": "Decimate"
+  },
+  "R": {
+   "base": 750.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.5,
+   "damage_type": "TRUE_DAMAGE",
+   "attr": "Maximum True Damage",
+   "cooldown": 120,
+   "name": "Noxian Guillotine"
+  }
+ },
+ "Diana": {
+  "Q": {
+   "base": 210.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 8,
+   "name": "Crescent Strike"
+  },
+  "W": {
+   "base": 204.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.54,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 15,
+   "name": "Pale Cascade"
+  },
+  "E": {
+   "base": 130.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 22,
+   "name": "Lunar Rush"
+  },
+  "R": {
+   "base": 740.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.2,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Damage Vs. 5 Champions",
+   "cooldown": 100,
+   "name": "Moonfall"
+  }
+ },
+ "DrMundo": {
+  "Q": {
+   "base": 650.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Capped Monster Damage",
+   "cooldown": 4,
+   "name": "Infected Bonesaw"
+  },
+  "W": {
+   "base": 320.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 17,
+   "name": "Heart Zapper"
+  },
+  "E": {
+   "base": 63.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Bonus Physical Damage",
+   "cooldown": 9,
+   "name": "Blunt Force Trauma"
+  }
+ },
+ "Draven": {
+  "Q": {
+   "base": 60.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.15,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Bonus Physical Damage",
+   "cooldown": 12,
+   "name": "Spinning Axe"
+  },
+  "E": {
+   "base": 215.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.5,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 18,
+   "name": "Stand Aside"
+  },
+  "R": {
+   "base": 750.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 3.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 100,
+   "name": "Whirling Death"
+  }
+ },
+ "Ekko": {
+  "Q": {
+   "base": 280.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 9,
+   "name": "Timewinder"
+  },
+  "E": {
+   "base": 150.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Bonus Magic Damage",
+   "cooldown": 9,
+   "name": "Phase Dive"
+  },
+  "R": {
+   "base": 500.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.75,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 110,
+   "name": "Chronobreak"
+  }
+ },
+ "Elise": {
+  "Q": {
+   "base": 170.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.08,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 6,
+   "name": "Venomous Bite"
+  },
+  "W": {
+   "base": 220.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.75,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Volatile Spiderling"
+  }
+ },
+ "Evelynn": {
+  "Q": {
+   "base": 345.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.75,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 4,
+   "name": "Hate Spike"
+  },
+  "W": {
+   "base": 450.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Bonus Magic Damage",
+   "cooldown": 15,
+   "name": "Allure"
+  },
+  "E": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.04,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Empowered Magic Damage",
+   "cooldown": 0.0,
+   "name": "Empowered Whiplash"
+  },
+  "R": {
+   "base": 900.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Empowered Damage",
+   "cooldown": 120,
+   "name": "Last Caress"
+  }
+ },
+ "Ezreal": {
+  "Q": {
+   "base": 120.0,
+   "ad_ratio": 1.3,
+   "ap_ratio": 0.15,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 5.5,
+   "name": "Mystic Shot"
+  },
+  "W": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Bonus Magic Damage",
+   "cooldown": 8,
+   "name": "Essence Flux"
+  },
+  "E": {
+   "base": 280.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.75,
+   "bonus_ad_ratio": 0.5,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 26,
+   "name": "Arcane Shift"
+  },
+  "R": {
+   "base": 750.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 120,
+   "name": "Trueshot Barrage"
+  }
+ },
+ "Fiddlesticks": {
+  "Q": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Increased Minimum Damage",
+   "cooldown": 15,
+   "name": "Terrify"
+  },
+  "W": {
+   "base": 360.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 10,
+   "name": "Bountiful Harvest"
+  },
+  "E": {
+   "base": 210.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 10,
+   "name": "Reap"
+  },
+  "R": {
+   "base": 1750.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 2.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 140,
+   "name": "Crowstorm"
+  }
+ },
+ "Fiora": {
+  "Q": {
+   "base": 110.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.1,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 13,
+   "name": "Lunge"
+  },
+  "W": {
+   "base": 270.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 24,
+   "name": "Riposte"
+  }
+ },
+ "Fizz": {
+  "Q": {
+   "base": 70.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.55,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "OTHER_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 8,
+   "name": "Urchin Strike"
+  },
+  "W": {
+   "base": 130.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.45,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Bonus Magic Damage",
+   "cooldown": 7,
+   "name": "Seastone Trident"
+  },
+  "E": {
+   "base": 280.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.95,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 16,
+   "name": "Playful"
+  },
+  "R": {
+   "base": 500.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.2,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Gigalodon Damage",
+   "cooldown": 100,
+   "name": "Chum the Waters"
+  }
+ },
+ "Galio": {
+  "Q": {
+   "base": 210.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 11,
+   "name": "Winds of War"
+  },
+  "W": {
+   "base": 180.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Magic Damage",
+   "cooldown": 18,
+   "name": "Shield of Durand"
+  },
+  "E": {
+   "base": 250.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 11,
+   "name": "Justice Punch"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 180,
+   "name": "Hero's Entrance"
+  }
+ },
+ "Gangplank": {
+  "Q": {
+   "base": 130.0,
+   "ad_ratio": 1.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 4.5,
+   "name": "Parrrley"
+  },
+  "E": {
+   "base": 195.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Bonus Champion Damage",
+   "cooldown": 0.5,
+   "name": "Powder Keg"
+  },
+  "R": {
+   "base": 2100.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 2.1,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Mixed Total Damage with Fire at Will and Death's Daughter",
+   "cooldown": 160,
+   "name": "Cannon Barrage"
+  }
+ },
+ "Garen": {
+  "Q": {
+   "base": 150.0,
+   "ad_ratio": 0.5,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Bonus Physical Damage",
+   "cooldown": 8,
+   "name": "Decisive Strike"
+  },
+  "E": {
+   "base": 20.0,
+   "ad_ratio": 0.6,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Increased Damage Per Spin",
+   "cooldown": 9,
+   "name": "Judgment"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "TRUE_DAMAGE",
+   "attr": "True Damage",
+   "cooldown": 120,
+   "name": "Demacian Justice"
+  }
+ },
+ "Gnar": {
+  "Q": {
+   "base": 225.0,
+   "ad_ratio": 1.4,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 20,
+   "name": "Boulder Toss"
+  },
+  "W": {
+   "base": 165.0,
+   "ad_ratio": 1.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 7,
+   "name": "Wallop"
+  },
+  "E": {
+   "base": 220.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 22,
+   "name": "Crunch"
+  },
+  "R": {
+   "base": 600.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.5,
+   "bonus_ad_ratio": 0.75,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Increased Damage",
+   "cooldown": 90,
+   "name": "GNAR!"
+  }
+ },
+ "Gragas": {
+  "Q": {
+   "base": 360.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.2,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Magic Damage",
+   "cooldown": 10,
+   "name": "Barrel Roll"
+  },
+  "W": {
+   "base": 440.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Capped Monster Damage",
+   "cooldown": 5,
+   "name": "Drunken Rage"
+  },
+  "E": {
+   "base": 260.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 14,
+   "name": "Body Slam"
+  },
+  "R": {
+   "base": 400.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 100,
+   "name": "Explosive Cask"
+  }
+ },
+ "Graves": {
+  "Q": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 2.2,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 13,
+   "name": "End of the Line"
+  },
+  "W": {
+   "base": 260.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 26,
+   "name": "Smoke Screen"
+  },
+  "R": {
+   "base": 575.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.5,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 100,
+   "name": "Collateral Damage"
+  }
+ },
+ "Gwen": {
+  "Q": {
+   "base": 310.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.51,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "OTHER_DAMAGE",
+   "attr": "Maximum Center Damage",
+   "cooldown": 6.5,
+   "name": "Snip Snip!"
+  },
+  "E": {
+   "base": 20.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.25,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Bonus Magic Damage On-Hit",
+   "cooldown": 12,
+   "name": "Skip 'n Slash"
+  },
+  "R": {
+   "base": 810.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8099999999999999,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Total Damage",
+   "cooldown": 120,
+   "name": "Needlework"
+  }
+ },
+ "Hecarim": {
+  "Q": {
+   "base": 160.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.9,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 4,
+   "name": "Rampage"
+  },
+  "W": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 14,
+   "name": "Spirit of Dread"
+  },
+  "E": {
+   "base": 180.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Physical Damage",
+   "cooldown": 20,
+   "name": "Devastating Charge"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic damage",
+   "cooldown": 140,
+   "name": "Onslaught of Shadows"
+  }
+ },
+ "Heimerdinger": {
+  "W": {
+   "base": 4500.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 9.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Combined Total Minion Damage",
+   "cooldown": 11,
+   "name": "Hextech Rocket Swarm"
+  },
+  "E": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 11,
+   "name": "CH-3X Lightning Grenade"
+  }
+ },
+ "Hwei": {
+  "Q": {
+   "base": 560.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.875,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Damage",
+   "cooldown": 0.0,
+   "name": "Severing Bolt"
+  },
+  "W": {
+   "base": 180.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.45,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Magic Damage",
+   "cooldown": 0.0,
+   "name": "Stirring Lights"
+  },
+  "E": {
+   "base": 230.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 0.0,
+   "name": "Grim Visage"
+  },
+  "R": {
+   "base": 540.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.95,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Total Damage",
+   "cooldown": 140,
+   "name": "Spiraling Despair"
+  }
+ },
+ "Illaoi": {
+  "W": {
+   "base": 60.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Minimum Physical Damage",
+   "cooldown": 4,
+   "name": "Harsh Lesson"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.5,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 120,
+   "name": "Leap of Faith"
+  }
+ },
+ "Irelia": {
+  "Q": {
+   "base": 85.0,
+   "ad_ratio": 0.7,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 10,
+   "name": "Bladesurge"
+  },
+  "W": {
+   "base": 150.0,
+   "ad_ratio": 1.2,
+   "ap_ratio": 1.2,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Physical Damage",
+   "cooldown": 20,
+   "name": "Defiant Dance"
+  },
+  "E": {
+   "base": 230.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 16,
+   "name": "Flawless Duet"
+  },
+  "R": {
+   "base": 275.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 125,
+   "name": "Vanguard's Edge"
+  }
+ },
+ "Ivern": {
+  "Q": {
+   "base": 260.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 14,
+   "name": "Rootcaller"
+  },
+  "W": {
+   "base": 50.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.2,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Bonus Magic Damage",
+   "cooldown": 0.5,
+   "name": "Brushmaker"
+  },
+  "E": {
+   "base": 150.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 11,
+   "name": "Triggerseed"
+  }
+ },
+ "Janna": {
+  "Q": {
+   "base": 285.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Magic Damage",
+   "cooldown": 14,
+   "name": "Howling Gale"
+  },
+  "W": {
+   "base": 175.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 8,
+   "name": "Zephyr"
+  },
+  "E": {
+   "base": 30.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.1,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "",
+   "attr": "Bonus Attack Damage",
+   "cooldown": 16,
+   "name": "Eye of the Storm"
+  }
+ },
+ "JarvanIV": {
+  "Q": {
+   "base": 250.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.45,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 10,
+   "name": "Dragon Strike"
+  },
+  "E": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Demacian Standard"
+  },
+  "R": {
+   "base": 450.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.8,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 120,
+   "name": "Cataclysm"
+  }
+ },
+ "Jax": {
+  "Q": {
+   "base": 225.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 8,
+   "name": "Leap Strike"
+  },
+  "W": {
+   "base": 190.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Bonus Magic Damage",
+   "cooldown": 7,
+   "name": "Empower"
+  },
+  "E": {
+   "base": 320.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Magic Damage",
+   "cooldown": 17,
+   "name": "Counter Strike"
+  },
+  "R": {
+   "base": 250.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 110,
+   "name": "Grandmaster-at-Arms"
+  }
+ },
+ "Jayce": {
+  "Q": {
+   "base": 434.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.96,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Increased Damage",
+   "cooldown": 8,
+   "name": "Shock Blast"
+  },
+  "W": {
+   "base": 440.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 10,
+   "name": "Lightning Field"
+  },
+  "E": {
+   "base": 700.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Monster Damage",
+   "cooldown": 20,
+   "name": "Thundering Blow"
+  }
+ },
+ "Jhin": {
+  "Q": {
+   "base": 295.2,
+   "ad_ratio": 1.517,
+   "ap_ratio": 1.23,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Final Bounce Physical Damage",
+   "cooldown": 7,
+   "name": "Dancing Grenade"
+  },
+  "W": {
+   "base": 200.0,
+   "ad_ratio": 0.5,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 12,
+   "name": "Deadly Flourish"
+  },
+  "E": {
+   "base": 260.0,
+   "ad_ratio": 1.2,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 2,
+   "name": "Captive Audience"
+  },
+  "R": {
+   "base": 1536.0,
+   "ad_ratio": 2.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Fourth Shot Damage",
+   "cooldown": 120,
+   "name": "Curtain Call"
+  }
+ },
+ "Jinx": {
+  "W": {
+   "base": 210.0,
+   "ad_ratio": 1.4,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 8,
+   "name": "Zap!"
+  },
+  "E": {
+   "base": 270.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 24,
+   "name": "Flame Chompers!"
+  },
+  "R": {
+   "base": 600.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.55,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Physical Damage",
+   "cooldown": 85,
+   "name": "Super Mega Death Rocket!"
+  }
+ },
+ "KSante": {
+  "Q": {
+   "base": 190.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 3.5,
+   "name": "Ntofo Strikes"
+  },
+  "W": {
+   "base": 500.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Monster Damage Cap",
+   "cooldown": 14,
+   "name": "Path Maker"
+  },
+  "R": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 120,
+   "name": "All Out"
+  }
+ },
+ "Kaisa": {
+  "Q": {
+   "base": 375.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.75,
+   "bonus_ad_ratio": 2.0625,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Evolved Single-Target Damage",
+   "cooldown": 10,
+   "name": "Icathian Rain"
+  },
+  "W": {
+   "base": 130.0,
+   "ad_ratio": 1.3,
+   "ap_ratio": 0.45,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 22,
+   "name": "Void Seeker"
+  }
+ },
+ "Kalista": {
+  "Q": {
+   "base": 270.0,
+   "ad_ratio": 1.05,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 9,
+   "name": "Pierce"
+  },
+  "W": {
+   "base": 200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Non-Champion Damage",
+   "cooldown": 30,
+   "name": "Sentinel"
+  },
+  "E": {
+   "base": 45.0,
+   "ad_ratio": 0.7,
+   "ap_ratio": 0.2,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 10,
+   "name": "Rend"
+  }
+ },
+ "Karma": {
+  "Q": {
+   "base": 790.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Damage",
+   "cooldown": 0.0,
+   "name": "Soulflare"
+  },
+  "W": {
+   "base": 280.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 12,
+   "name": "Focused Resolve"
+  }
+ },
+ "Karthus": {
+  "Q": {
+   "base": 232.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Enhanced Damage",
+   "cooldown": 1,
+   "name": "Lay Waste"
+  },
+  "E": {
+   "base": 110.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.2,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Damage Per Second",
+   "cooldown": 0.5,
+   "name": "Defile"
+  },
+  "R": {
+   "base": 500.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 200,
+   "name": "Requiem"
+  }
+ },
+ "Kassadin": {
+  "Q": {
+   "base": 185.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 10,
+   "name": "Null Sphere"
+  },
+  "W": {
+   "base": 150.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Increased Bonus Magic Damage",
+   "cooldown": 7,
+   "name": "Nether Blade"
+  },
+  "E": {
+   "base": 190.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.65,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 21,
+   "name": "Force Pulse"
+  },
+  "R": {
+   "base": 330.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.78,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Magic Damage",
+   "cooldown": 5,
+   "name": "Riftwalk"
+  }
+ },
+ "Katarina": {
+  "Q": {
+   "base": 220.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 11,
+   "name": "Bouncing Blade"
+  },
+  "E": {
+   "base": 60.0,
+   "ad_ratio": 0.4,
+   "ap_ratio": 0.25,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Shunpo"
+  },
+  "R": {
+   "base": 750.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 2.85,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Magic Damage",
+   "cooldown": 75,
+   "name": "Death Lotus"
+  }
+ },
+ "Kayle": {
+  "Q": {
+   "base": 220.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.6,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Radiant Blast"
+  },
+  "E": {
+   "base": 35.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.2,
+   "bonus_ad_ratio": 0.1,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Passive Damage",
+   "cooldown": 8,
+   "name": "Starfire Spellblade"
+  },
+  "R": {
+   "base": 400.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 160,
+   "name": "Divine Judgment"
+  }
+ },
+ "Kayn": {
+  "Q": {
+   "base": 800.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Capped Monster Damage",
+   "cooldown": 7,
+   "name": "Reaping Slash"
+  },
+  "W": {
+   "base": 265.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.1,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 13,
+   "name": "Blade's Reach"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.5,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 120,
+   "name": "Umbral Trespass"
+  }
+ },
+ "Kennen": {
+  "Q": {
+   "base": 275.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.75,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 7,
+   "name": "Thundering Shuriken"
+  },
+  "W": {
+   "base": 170.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 13,
+   "name": "Electrical Surge"
+  },
+  "E": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 10,
+   "name": "Lightning Rush"
+  },
+  "R": {
+   "base": 825.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.6875,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Single-Target Damage",
+   "cooldown": 120,
+   "name": "Slicing Maelstrom"
+  }
+ },
+ "Khazix": {
+  "Q": {
+   "base": 378.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 2.31,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Increased Damage",
+   "cooldown": 4,
+   "name": "Taste Their Fear"
+  },
+  "W": {
+   "base": 205.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 9,
+   "name": "Void Spike"
+  },
+  "E": {
+   "base": 205.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.4,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 20,
+   "name": "Leap"
+  }
+ },
+ "Kindred": {
+  "Q": {
+   "base": 140.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.75,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 9,
+   "name": "Dance of Arrows"
+  },
+  "W": {
+   "base": 67.5,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.3,
+   "bonus_ad_ratio": 0.3,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Monster Damage",
+   "cooldown": 18,
+   "name": "Wolf's Frenzy"
+  },
+  "E": {
+   "base": 200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Additional Physical Damage",
+   "cooldown": 14,
+   "name": "Mounting Dread"
+  }
+ },
+ "Kled": {
+  "Q": {
+   "base": 390.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.8,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 11,
+   "name": "Bear Trap on a Rope"
+  },
+  "W": {
+   "base": 151.75,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Structure Bonus Damage",
+   "cooldown": 13,
+   "name": "Violent Tendencies"
+  },
+  "E": {
+   "base": 270.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.1,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 13,
+   "name": "Jousting"
+  }
+ },
+ "KogMaw": {
+  "Q": {
+   "base": 260.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 7,
+   "name": "Caustic Spittle"
+  },
+  "E": {
+   "base": 230.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.65,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Void Ooze"
+  },
+  "R": {
+   "base": 360.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 1.5,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Magic Damage",
+   "cooldown": 2,
+   "name": "Living Artillery"
+  }
+ },
+ "Leblanc": {
+  "Q": {
+   "base": 330.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 6,
+   "name": "Sigil of Malice"
+  },
+  "W": {
+   "base": 235.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 15,
+   "name": "Distortion"
+  },
+  "E": {
+   "base": 370.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.25,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Damage",
+   "cooldown": 14,
+   "name": "Ethereal Chains"
+  },
+  "R": {
+   "base": 630.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.25,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 45,
+   "name": "Mimic"
+  }
+ },
+ "LeeSin": {
+  "Q": {
+   "base": 310.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 2.3,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Physical Damage",
+   "cooldown": 0.0,
+   "name": "Resonating Strike"
+  },
+  "E": {
+   "base": 135.0,
+   "ad_ratio": 1.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 8,
+   "name": "Tempest"
+  },
+  "R": {
+   "base": 625.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 2.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 110,
+   "name": "Dragon's Rage"
+  }
+ },
+ "Leona": {
+  "Q": {
+   "base": 110.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.3,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Bonus Magic Damage",
+   "cooldown": 5,
+   "name": "Shield of Daybreak"
+  },
+  "W": {
+   "base": 175.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 14,
+   "name": "Eclipse"
+  },
+  "E": {
+   "base": 210.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Zenith Blade"
+  },
+  "R": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 90,
+   "name": "Solar Flare"
+  }
+ },
+ "Lillia": {
+  "Q": {
+   "base": 150.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "OTHER_DAMAGE",
+   "attr": "Total Mixed Damage",
+   "cooldown": 6,
+   "name": "Blooming Blows"
+  },
+  "W": {
+   "base": 480.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.05,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Increased Damage",
+   "cooldown": 14,
+   "name": "Watch Out! Eep!"
+  },
+  "E": {
+   "base": 160.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Swirlseed"
+  },
+  "R": {
+   "base": 200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 150,
+   "name": "Lilting Lullaby"
+  }
+ },
+ "Lissandra": {
+  "Q": {
+   "base": 220.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.75,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 8,
+   "name": "Ice Shard"
+  },
+  "W": {
+   "base": 210.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 10,
+   "name": "Ring of Frost"
+  },
+  "E": {
+   "base": 210.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 24,
+   "name": "Glacial Path"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.75,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 120,
+   "name": "Frozen Tomb"
+  }
+ },
+ "Lucian": {
+  "Q": {
+   "base": 205.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.2,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 9,
+   "name": "Piercing Light"
+  },
+  "W": {
+   "base": 215.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 14,
+   "name": "Ardent Blaze"
+  },
+  "R": {
+   "base": 1980.0,
+   "ad_ratio": 11.5,
+   "ap_ratio": 6.8999999999999995,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Minion Damage",
+   "cooldown": 110,
+   "name": "The Culling"
+  }
+ },
+ "Lulu": {
+  "Q": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.75,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 7,
+   "name": "Glitterlance"
+  },
+  "E": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 8,
+   "name": "Help, Pix!"
+  }
+ },
+ "Lux": {
+  "Q": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.65,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 11,
+   "name": "Light Binding"
+  },
+  "E": {
+   "base": 265.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 10,
+   "name": "Lucent Singularity"
+  },
+  "R": {
+   "base": 500.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.2,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 60,
+   "name": "Final Spark"
+  }
+ },
+ "Malphite": {
+  "Q": {
+   "base": 270.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 8,
+   "name": "Seismic Shard"
+  },
+  "W": {
+   "base": 70.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.2,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Bonus Physical Damage",
+   "cooldown": 10,
+   "name": "Thunderclap"
+  },
+  "E": {
+   "base": 230.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 7,
+   "name": "Ground Slam"
+  },
+  "R": {
+   "base": 400.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 130,
+   "name": "Unstoppable Force"
+  }
+ },
+ "Malzahar": {
+  "Q": {
+   "base": 210.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.55,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 6,
+   "name": "Call of the Void"
+  },
+  "W": {
+   "base": 253.5,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 1.2,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Minion Damage",
+   "cooldown": 8,
+   "name": "Void Swarm"
+  },
+  "E": {
+   "base": 220.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 11,
+   "name": "Malefic Visions"
+  },
+  "R": {
+   "base": 275.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 140,
+   "name": "Nether Grasp"
+  }
+ },
+ "Maokai": {
+  "Q": {
+   "base": 405.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Monster Damage",
+   "cooldown": 7,
+   "name": "Bramble Smash"
+  },
+  "W": {
+   "base": 160.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 14,
+   "name": "Twisted Advance"
+  },
+  "E": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Enhanced Damage",
+   "cooldown": 18,
+   "name": "Sapling Toss"
+  },
+  "R": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.75,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 130,
+   "name": "Nature's Grasp"
+  }
+ },
+ "MasterYi": {
+  "Q": {
+   "base": 455.0,
+   "ad_ratio": 1.225,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Max Single-Target Monster Damage",
+   "cooldown": 20,
+   "name": "Alpha Strike"
+  },
+  "E": {
+   "base": 40.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.35,
+   "damage_type": "TRUE_DAMAGE",
+   "attr": "Bonus True Damage",
+   "cooldown": 14,
+   "name": "Wuju Style"
+  }
+ },
+ "Mel": {
+  "Q": {
+   "base": 230.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.85,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 10,
+   "name": "Radiant Volley"
+  },
+  "E": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Orb Magic Damage",
+   "cooldown": 12,
+   "name": "Solar Snare"
+  },
+  "R": {
+   "base": 200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 120,
+   "name": "Golden Eclipse"
+  }
+ },
+ "Milio": {
+  "Q": {
+   "base": 320.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.2,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 10,
+   "name": "Ultra Mega Fire Kick"
+  }
+ },
+ "MissFortune": {
+  "Q": {
+   "base": 120.0,
+   "ad_ratio": 1.0,
+   "ap_ratio": 0.35,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 7,
+   "name": "Double Up"
+  },
+  "E": {
+   "base": 190.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.2,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 18,
+   "name": "Make It Rain"
+  }
+ },
+ "Mordekaiser": {
+  "Q": {
+   "base": 265.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 8,
+   "name": "Obliterate"
+  },
+  "E": {
+   "base": 120.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 18,
+   "name": "Death's Grasp"
+  }
+ },
+ "Morgana": {
+  "Q": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 10,
+   "name": "Dark Binding"
+  },
+  "W": {
+   "base": 756.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 2.295,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Total Damage",
+   "cooldown": 12,
+   "name": "Tormented Shadow"
+  },
+  "R": {
+   "base": 700.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 120,
+   "name": "Soul Shackles"
+  }
+ },
+ "Naafiri": {
+  "Q": {
+   "base": 370.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 2.4,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Total Physical Damage",
+   "cooldown": 9,
+   "name": "Darkin Daggers"
+  },
+  "E": {
+   "base": 215.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.2,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 11,
+   "name": "Eviscerate"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.2,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 110,
+   "name": "Hounds' Pursuit"
+  }
+ },
+ "Nami": {
+  "Q": {
+   "base": 310.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Aqua Prison"
+  },
+  "W": {
+   "base": 200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 10,
+   "name": "Ebb and Flow"
+  },
+  "E": {
+   "base": 180.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Bonus Magic Damage",
+   "cooldown": 11,
+   "name": "Tidecaller's Blessing"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 120,
+   "name": "Tidal Wave"
+  }
+ },
+ "Nasus": {
+  "Q": {
+   "base": 115.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Bonus Physical Damage",
+   "cooldown": 7.5,
+   "name": "Siphoning Strike"
+  },
+  "E": {
+   "base": 340.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.2,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 12,
+   "name": "Spirit Fire"
+  }
+ },
+ "Nautilus": {
+  "Q": {
+   "base": 265.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 14,
+   "name": "Dredge Line"
+  },
+  "W": {
+   "base": 70.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Titan's Wrath"
+  },
+  "E": {
+   "base": 585.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Total Monster Damage",
+   "cooldown": 7,
+   "name": "Riptide"
+  },
+  "R": {
+   "base": 400.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Increased Damage",
+   "cooldown": 120,
+   "name": "Depth Charge"
+  }
+ },
+ "Neeko": {
+  "Q": {
+   "base": 530.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.1,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Maximum Magic Damage",
+   "cooldown": 9,
+   "name": "Blooming Burst"
+  },
+  "W": {
+   "base": 170.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Bonus Magic Damage",
+   "cooldown": 16,
+   "name": "Shapesplitter"
+  },
+  "E": {
+   "base": 210.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.65,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Tangle-Barbs"
+  },
+  "R": {
+   "base": 550.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.2,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 120,
+   "name": "Pop Blossom"
+  }
+ },
+ "Nidalee": {
+  "Q": {
+   "base": 487.5,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.625,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Magic Damage",
+   "cooldown": 6,
+   "name": "Javelin Toss"
+  },
+  "W": {
+   "base": 200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.2,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 13,
+   "name": "Bushwhack"
+  },
+  "E": {
+   "base": 250.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.55,
+   "bonus_ad_ratio": 0.7,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 6,
+   "name": "Swipe"
+  }
+ },
+ "Nilah": {
+  "Q": {
+   "base": 50.0,
+   "ad_ratio": 2.2,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Physical Damage",
+   "cooldown": 4,
+   "name": "Formless Blade"
+  },
+  "E": {
+   "base": 100.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.2,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 0.5,
+   "name": "Slipstream"
+  },
+  "R": {
+   "base": 465.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.4,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Total Physical Damage",
+   "cooldown": 110,
+   "name": "Apotheosis"
+  }
+ },
+ "Nocturne": {
+  "Q": {
+   "base": 245.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.85,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical damage",
+   "cooldown": 8,
+   "name": "Duskbringer"
+  },
+  "E": {
+   "base": 260.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 15,
+   "name": "Unspeakable Horror"
+  },
+  "R": {
+   "base": 400.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.2,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 140,
+   "name": "Paranoia"
+  }
+ },
+ "Nunu": {
+  "Q": {
+   "base": 1200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "OTHER_DAMAGE",
+   "attr": "Non-Champion True Damage",
+   "cooldown": 12,
+   "name": "Consume"
+  },
+  "W": {
+   "base": 360.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Magic Damage",
+   "cooldown": 14,
+   "name": "Biggest Snowball Ever!"
+  },
+  "E": {
+   "base": 432.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.35,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Total Magic Damage",
+   "cooldown": 14,
+   "name": "Snowball Barrage"
+  },
+  "R": {
+   "base": 1275.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 3.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 110,
+   "name": "Absolute Zero"
+  }
+ },
+ "Olaf": {
+  "Q": {
+   "base": 330.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Monster Damage",
+   "cooldown": 9,
+   "name": "Undertow"
+  },
+  "E": {
+   "base": 250.0,
+   "ad_ratio": 0.5,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "TRUE_DAMAGE",
+   "attr": "True Damage",
+   "cooldown": 11,
+   "name": "Reckless Swing"
+  },
+  "R": {
+   "base": 30.0,
+   "ad_ratio": 0.25,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "",
+   "attr": "Bonus Attack Damage",
+   "cooldown": 100,
+   "name": "Ragnarok"
+  }
+ },
+ "Orianna": {
+  "Q": {
+   "base": 180.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.55,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 6,
+   "name": "Command: Attack"
+  },
+  "W": {
+   "base": 270.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 7,
+   "name": "Command: Dissonance"
+  },
+  "E": {
+   "base": 180.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.3,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 9,
+   "name": "Command: Protect"
+  },
+  "R": {
+   "base": 550.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.95,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 110,
+   "name": "Command: Shockwave"
+  }
+ },
+ "Ornn": {
+  "Q": {
+   "base": 120.0,
+   "ad_ratio": 1.1,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 9,
+   "name": "Volcanic Rupture"
+  },
+  "W": {
+   "base": 280.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Minimum/Minion Damage",
+   "cooldown": 12,
+   "name": "Bellows Breath"
+  },
+  "E": {
+   "base": 260.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 14,
+   "name": "Searing Charge"
+  },
+  "R": {
+   "base": 450.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 140,
+   "name": "Call of the Forge God"
+  }
+ },
+ "Pantheon": {
+  "Q": {
+   "base": 455.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 2.3,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Increased Hurl Damage",
+   "cooldown": 11,
+   "name": "Comet Spear"
+  },
+  "E": {
+   "base": 255.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.5,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 22,
+   "name": "Aegis Assault"
+  },
+  "R": {
+   "base": 700.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "OTHER_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 180,
+   "name": "Grand Starfall"
+  }
+ },
+ "Poppy": {
+  "Q": {
+   "base": 650.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 2.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Maximum Minion/Monster Damage",
+   "cooldown": 8,
+   "name": "Hammer Shock"
+  },
+  "W": {
+   "base": 230.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 20,
+   "name": "Steadfast Presence"
+  },
+  "E": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.2,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 14,
+   "name": "Heroic Charge"
+  },
+  "R": {
+   "base": 400.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.9,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Increased Damage",
+   "cooldown": 140,
+   "name": "Keeper's Verdict"
+  }
+ },
+ "Pyke": {
+  "Q": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.75,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 10,
+   "name": "Bone Skewer"
+  },
+  "E": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 15,
+   "name": "Phantom Undertow"
+  }
+ },
+ "Qiyana": {
+  "Q": {
+   "base": 288.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.44,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Increased Damage",
+   "cooldown": 0.0,
+   "name": "Elemental Wrath"
+  },
+  "W": {
+   "base": 40.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.45,
+   "bonus_ad_ratio": 0.2,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Bonus Magic Damage",
+   "cooldown": 7,
+   "name": "Terrashape"
+  },
+  "E": {
+   "base": 210.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.5,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 11,
+   "name": "Audacity"
+  },
+  "R": {
+   "base": 1000.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.25,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Capped Monster Health Damage",
+   "cooldown": 120,
+   "name": "Supreme Display of Talent"
+  }
+ },
+ "Quinn": {
+  "Q": {
+   "base": 205.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 1.2,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 11,
+   "name": "Blinding Assault"
+  },
+  "E": {
+   "base": 140.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.2,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical damage",
+   "cooldown": 12,
+   "name": "Vault"
+  }
+ },
+ "Rakan": {
+  "Q": {
+   "base": 250.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 11,
+   "name": "Gleaming Quill"
+  },
+  "W": {
+   "base": 270.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 14,
+   "name": "Grand Entrance"
+  },
+  "R": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 130,
+   "name": "The Quickness"
+  }
+ },
+ "Rammus": {
+  "Q": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Powerball"
+  },
+  "E": {
+   "base": 160.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "",
+   "attr": "Monster Magic Damage",
+   "cooldown": 12,
+   "name": "Frenzying Taunt"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 120,
+   "name": "Soaring Slam"
+  }
+ },
+ "RekSai": {
+  "Q": {
+   "base": 170.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.25,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 10,
+   "name": "Prey Seeker"
+  },
+  "W": {
+   "base": 130.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 1,
+   "name": "Unburrow"
+  },
+  "E": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.8,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "True Damage",
+   "cooldown": 6,
+   "name": "Furious Bite"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 120,
+   "name": "Void Rush"
+  }
+ },
+ "Rell": {
+  "Q": {
+   "base": 220.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 11,
+   "name": "Shattering Strike"
+  },
+  "W": {
+   "base": 180.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 10,
+   "name": "Ferromancy: Crash Down"
+  },
+  "R": {
+   "base": 280.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.1,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 120,
+   "name": "Magnet Storm"
+  }
+ },
+ "Renata": {
+  "Q": {
+   "base": 260.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 16,
+   "name": "Handshake"
+  },
+  "E": {
+   "base": 185.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.55,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 14,
+   "name": "Loyalty Program"
+  }
+ },
+ "Renekton": {
+  "Q": {
+   "base": 270.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.4,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Enhanced Damage",
+   "cooldown": 7,
+   "name": "Cull the Meek"
+  },
+  "W": {
+   "base": 195.0,
+   "ad_ratio": 2.25,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 16,
+   "name": "Ruthless Predator"
+  },
+  "E": {
+   "base": 410.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 2.25,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 0.0,
+   "name": "Dice"
+  },
+  "R": {
+   "base": 3600.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.5,
+   "bonus_ad_ratio": 1.5,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 120,
+   "name": "Dominus"
+  }
+ },
+ "Rengar": {
+  "Q": {
+   "base": 150.0,
+   "ad_ratio": 0.15,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Bonus Physical Damage",
+   "cooldown": 6,
+   "name": "Savagery"
+  },
+  "W": {
+   "base": 170.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 16,
+   "name": "Battle Roar"
+  },
+  "E": {
+   "base": 235.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.8,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 10,
+   "name": "Bola Strike"
+  }
+ },
+ "Riven": {
+  "Q": {
+   "base": 495.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 2.55,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 13,
+   "name": "Broken Wings"
+  },
+  "W": {
+   "base": 185.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 11,
+   "name": "Ki Burst"
+  },
+  "R": {
+   "base": 600.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.8,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Physical Damage",
+   "cooldown": 0.0,
+   "name": "Wind Slash"
+  }
+ },
+ "Rumble": {
+  "Q": {
+   "base": 270.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.65,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Enhanced Damage",
+   "cooldown": 10,
+   "name": "Flamespitter"
+  },
+  "E": {
+   "base": 465.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Enhanced Damage",
+   "cooldown": 0.5,
+   "name": "Electro Harpoon"
+  },
+  "R": {
+   "base": 1400.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.75,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Magic Damage",
+   "cooldown": 130,
+   "name": "The Equalizer"
+  }
+ },
+ "Ryze": {
+  "Q": {
+   "base": 155.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.55,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 5,
+   "name": "Overload"
+  },
+  "W": {
+   "base": 180.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 11,
+   "name": "Rune Prison"
+  },
+  "E": {
+   "base": 180.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 3.5,
+   "name": "Spell Flux"
+  }
+ },
+ "Samira": {
+  "Q": {
+   "base": 25.0,
+   "ad_ratio": 1.25,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 6,
+   "name": "Flair"
+  },
+  "W": {
+   "base": 160.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 30,
+   "name": "Blade Whirl"
+  },
+  "E": {
+   "base": 90.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.2,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 20,
+   "name": "Wild Rush"
+  },
+  "R": {
+   "base": 250.0,
+   "ad_ratio": 4.5,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 5,
+   "name": "Inferno Trigger"
+  }
+ },
+ "Sejuani": {
+  "Q": {
+   "base": 290.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 19,
+   "name": "Arctic Assault"
+  },
+  "W": {
+   "base": 130.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 9,
+   "name": "Winter's Wrath"
+  },
+  "E": {
+   "base": 255.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 1.5,
+   "name": "Permafrost"
+  },
+  "R": {
+   "base": 400.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Increased Damage",
+   "cooldown": 130,
+   "name": "Glacial Prison"
+  }
+ },
+ "Senna": {
+  "Q": {
+   "base": 150.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.4,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 15,
+   "name": "Piercing Darkness"
+  },
+  "W": {
+   "base": 250.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.7,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 11,
+   "name": "Last Embrace"
+  },
+  "R": {
+   "base": 550.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 1.15,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 140,
+   "name": "Dawning Shadow"
+  }
+ },
+ "Seraphine": {
+  "Q": {
+   "base": 280.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.875,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Champion Damage",
+   "cooldown": 8,
+   "name": "High Note"
+  },
+  "E": {
+   "base": 190.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 11,
+   "name": "Beat Drop"
+  },
+  "R": {
+   "base": 250.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 160,
+   "name": "Encore"
+  }
+ },
+ "Sett": {
+  "Q": {
+   "base": 100.0,
+   "ad_ratio": 0.02,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Bonus Physical Damage",
+   "cooldown": 9,
+   "name": "Knuckle Down"
+  },
+  "W": {
+   "base": 160.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.25,
+   "damage_type": "OTHER_DAMAGE",
+   "attr": "Damage",
+   "cooldown": 18,
+   "name": "Haymaker"
+  },
+  "E": {
+   "base": 230.0,
+   "ad_ratio": 0.6,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Monster Physical Damage",
+   "cooldown": 16,
+   "name": "Facebreaker"
+  },
+  "R": {
+   "base": 400.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.2,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 120,
+   "name": "The Show Stopper"
+  }
+ },
+ "Shaco": {
+  "Q": {
+   "base": 65.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.65,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Bonus Physical Damage",
+   "cooldown": 12,
+   "name": "Deceive"
+  },
+  "W": {
+   "base": 165.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.18,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Increased Monster Damage",
+   "cooldown": 15,
+   "name": "Jack in the Box"
+  },
+  "E": {
+   "base": 255.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 1.2,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Increased Damage",
+   "cooldown": 8,
+   "name": "Two-Shiv Poison"
+  },
+  "R": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 100,
+   "name": "Hallucinate"
+  }
+ },
+ "Shen": {
+  "Q": {
+   "base": 200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Monster Damage",
+   "cooldown": 8,
+   "name": "Twilight Assault"
+  },
+  "E": {
+   "base": 160.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 18,
+   "name": "Shadow Dash"
+  }
+ },
+ "Shyvana": {
+  "W": {
+   "base": 30.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.1,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage Per Tick",
+   "cooldown": 12,
+   "name": "Burnout"
+  },
+  "E": {
+   "base": 380.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Increased Damage",
+   "cooldown": 12,
+   "name": "Flame Breath"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 0.0,
+   "name": "Dragon's Descent"
+  }
+ },
+ "Singed": {
+  "Q": {
+   "base": 120.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.85,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 1,
+   "name": "Poison Trail"
+  },
+  "E": {
+   "base": 90.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.55,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 10,
+   "name": "Fling"
+  }
+ },
+ "Sion": {
+  "Q": {
+   "base": 525.0,
+   "ad_ratio": 3.6,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Monster Damage",
+   "cooldown": 10,
+   "name": "Decimating Smash"
+  },
+  "W": {
+   "base": 140.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 15,
+   "name": "Soul Furnace"
+  },
+  "E": {
+   "base": 205.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.55,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Roar of the Slayer"
+  },
+  "R": {
+   "base": 1200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.8,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Physical Damage",
+   "cooldown": 140,
+   "name": "Unstoppable Onslaught"
+  }
+ },
+ "Sivir": {
+  "Q": {
+   "base": 320.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.2,
+   "bonus_ad_ratio": 2.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Maximum Champion Damage",
+   "cooldown": 10,
+   "name": "Boomerang Blade"
+  }
+ },
+ "Skarner": {
+  "Q": {
+   "base": 400.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.8,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Monster Damage",
+   "cooldown": 0.0,
+   "name": "Upheaval"
+  },
+  "W": {
+   "base": 130.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "OTHER_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 10,
+   "name": "Seismic Bastion"
+  },
+  "E": {
+   "base": 150.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 22,
+   "name": "Ixtal's Impact"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 120,
+   "name": "Impale"
+  }
+ },
+ "Smolder": {
+  "Q": {
+   "base": 268.75,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 2.795,
+   "damage_type": "OTHER_DAMAGE",
+   "attr": "Maximum Damage with Infinity Edge",
+   "cooldown": 5.5,
+   "name": "Super Scorcher Breath"
+  },
+  "W": {
+   "base": 210.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 1.25,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage On Champion Hit",
+   "cooldown": 14,
+   "name": "Achooo!"
+  },
+  "E": {
+   "base": 150.0,
+   "ad_ratio": 1.5,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Minimum Total Physical Damage",
+   "cooldown": 24,
+   "name": "Flap, Flap, Flap"
+  },
+  "R": {
+   "base": 600.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.5,
+   "bonus_ad_ratio": 1.65,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Increased Physical Damage",
+   "cooldown": 120,
+   "name": "MMOOOMMMM!"
+  }
+ },
+ "Sona": {
+  "Q": {
+   "base": 190.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 8,
+   "name": "Hymn of Valor"
+  },
+  "W": {
+   "base": 105.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "",
+   "attr": "Minimum Damage Mitigated",
+   "cooldown": 10,
+   "name": "Aria of Perseverance"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 140,
+   "name": "Crescendo"
+  }
+ },
+ "Soraka": {
+  "Q": {
+   "base": 225.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.35,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 8,
+   "name": "Starcall"
+  },
+  "E": {
+   "base": 340.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 20,
+   "name": "Equinox"
+  }
+ },
+ "Swain": {
+  "Q": {
+   "base": 360.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Damage",
+   "cooldown": 7,
+   "name": "Death's Hand"
+  },
+  "W": {
+   "base": 210.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 22,
+   "name": "Vision of Empire"
+  },
+  "E": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Nevermove"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 8,
+   "name": "Demonflare"
+  }
+ },
+ "Sylas": {
+  "Q": {
+   "base": 400.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.2,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 10,
+   "name": "Chain Lash"
+  },
+  "W": {
+   "base": 215.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Kingslayer"
+  },
+  "E": {
+   "base": 280.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 0.0,
+   "name": "Abduct"
+  }
+ },
+ "Syndra": {
+  "Q": {
+   "base": 215.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 7,
+   "name": "Dark Sphere"
+  },
+  "W": {
+   "base": 235.2,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.77,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Mixed Damage",
+   "cooldown": 12,
+   "name": "Force of Will"
+  },
+  "E": {
+   "base": 200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 17,
+   "name": "Scatter the Weak"
+  },
+  "R": {
+   "base": 1190.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Magic Damage",
+   "cooldown": 120,
+   "name": "Unleashed Power"
+  }
+ },
+ "TahmKench": {
+  "Q": {
+   "base": 303.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.015,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 7,
+   "name": "Tongue Lash"
+  },
+  "W": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 21,
+   "name": "Abyssal Dive"
+  },
+  "R": {
+   "base": 400.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.15,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 0.0,
+   "name": "Regurgitate"
+  }
+ },
+ "Taliyah": {
+  "Q": {
+   "base": 338.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.3,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 7,
+   "name": "Threaded Volley"
+  },
+  "E": {
+   "base": 262.5,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.75,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Maximum Detonation Damage",
+   "cooldown": 14,
+   "name": "Unraveled Earth"
+  }
+ },
+ "Talon": {
+  "Q": {
+   "base": 217.5,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.5,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Critical Physical Damage",
+   "cooldown": 8,
+   "name": "Noxian Diplomacy"
+  },
+  "W": {
+   "base": 270.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.3,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 9,
+   "name": "Rake"
+  },
+  "R": {
+   "base": 360.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 2.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 100,
+   "name": "Shadow Assault"
+  }
+ },
+ "Taric": {
+  "E": {
+   "base": 250.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 16,
+   "name": "Dazzle"
+  }
+ },
+ "Teemo": {
+  "Q": {
+   "base": 260.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 7,
+   "name": "Blinding Dart"
+  },
+  "E": {
+   "base": 174.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.58,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Monster Poison Damage",
+   "cooldown": 0.0,
+   "name": "Toxic Shot"
+  },
+  "R": {
+   "base": 450.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 0.25,
+   "name": "Noxious Trap"
+  }
+ },
+ "Thresh": {
+  "Q": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 19,
+   "name": "Death Sentence"
+  },
+  "E": {
+   "base": 255.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 13,
+   "name": "Flay"
+  },
+  "R": {
+   "base": 550.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 120,
+   "name": "The Box"
+  }
+ },
+ "Tristana": {
+  "W": {
+   "base": 210.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 22,
+   "name": "Rocket Jump"
+  },
+  "E": {
+   "base": 200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 2.8,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Full Stack Physical Damage",
+   "cooldown": 16,
+   "name": "Explosive Charge"
+  },
+  "R": {
+   "base": 325.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.7,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 100,
+   "name": "Buster Shot"
+  }
+ },
+ "Trundle": {
+  "Q": {
+   "base": 90.0,
+   "ad_ratio": 0.55,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Bonus Physical Damage",
+   "cooldown": 3.5,
+   "name": "Chomp"
+  }
+ },
+ "Tryndamere": {
+  "Q": {
+   "base": 25.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "",
+   "attr": "Bonus Attack Damage",
+   "cooldown": 12,
+   "name": "Bloodlust"
+  },
+  "W": {
+   "base": 80.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "",
+   "attr": "Attack Damage Reduction",
+   "cooldown": 14,
+   "name": "Mocking Shout"
+  },
+  "E": {
+   "base": 195.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 1.3,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 12,
+   "name": "Spinning Slash"
+  }
+ },
+ "TwistedFate": {
+  "Q": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.85,
+   "bonus_ad_ratio": 0.5,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 6,
+   "name": "Wild Cards"
+  },
+  "W": {
+   "base": 120.0,
+   "ad_ratio": 1.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 6,
+   "name": "Pick a Card"
+  },
+  "E": {
+   "base": 165.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.4,
+   "bonus_ad_ratio": 0.2,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Bonus Magic Damage",
+   "cooldown": 0.0,
+   "name": "Stacked Deck"
+  }
+ },
+ "Twitch": {
+  "E": {
+   "base": 270.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 2.1,
+   "bonus_ad_ratio": 2.1,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Mixed Damage",
+   "cooldown": 12,
+   "name": "Contaminate"
+  },
+  "R": {
+   "base": 60.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Bonus Attack Damage",
+   "cooldown": 90,
+   "name": "Spray and Pray"
+  }
+ },
+ "Udyr": {
+  "Q": {
+   "base": 35.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.25,
+   "damage_type": "OTHER_DAMAGE",
+   "attr": "Bonus Physical Damage On-Hit",
+   "cooldown": 6,
+   "name": "Wilding Claw"
+  },
+  "R": {
+   "base": 400.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.4,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 6,
+   "name": "Wingborne Storm"
+  }
+ },
+ "Urgot": {
+  "Q": {
+   "base": 205.0,
+   "ad_ratio": 0.7,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 10,
+   "name": "Corrosive Charge"
+  },
+  "W": {
+   "base": 12.0,
+   "ad_ratio": 0.34,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Modified Physical Damage",
+   "cooldown": 12,
+   "name": "Purge"
+  },
+  "E": {
+   "base": 210.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 16,
+   "name": "Disdain"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.5,
+   "damage_type": "OTHER_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 100,
+   "name": "Fear Beyond Death"
+  }
+ },
+ "Varus": {
+  "Q": {
+   "base": 370.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.7,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Physical Damage",
+   "cooldown": 16,
+   "name": "Piercing Arrow"
+  },
+  "W": {
+   "base": 30.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.35,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Bonus Magic Damage",
+   "cooldown": 40,
+   "name": "Blighted Quiver"
+  },
+  "E": {
+   "base": 220.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 18,
+   "name": "Hail of Arrows"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 100,
+   "name": "Chain of Corruption"
+  }
+ },
+ "Vayne": {
+  "W": {
+   "base": 110.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "TRUE_DAMAGE",
+   "attr": "Minimum Bonus Damage",
+   "cooldown": 0.0,
+   "name": "Silver Bolts"
+  },
+  "E": {
+   "base": 475.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.25,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 20,
+   "name": "Condemn"
+  },
+  "R": {
+   "base": 65.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "",
+   "attr": "Bonus Attack Damage",
+   "cooldown": 100,
+   "name": "Final Hour"
+  }
+ },
+ "Veigar": {
+  "Q": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 6,
+   "name": "Baleful Strike"
+  },
+  "W": {
+   "base": 305.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 8,
+   "name": "Dark Matter"
+  },
+  "R": {
+   "base": 650.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Magic Damage",
+   "cooldown": 100,
+   "name": "Primordial Burst"
+  }
+ },
+ "Velkoz": {
+  "Q": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 7,
+   "name": "Plasma Fission"
+  },
+  "W": {
+   "base": 275.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.45,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 1.5,
+   "name": "Void Rift"
+  },
+  "E": {
+   "base": 190.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.3,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 14,
+   "name": "Tectonic Disruption"
+  },
+  "R": {
+   "base": 800.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.25,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "OTHER_DAMAGE",
+   "attr": "Maximum Damage",
+   "cooldown": 100,
+   "name": "Life Form Disintegration Ray"
+  }
+ },
+ "Vex": {
+  "Q": {
+   "base": 250.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 8,
+   "name": "Mistral Bolt"
+  },
+  "W": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.3,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 16,
+   "name": "Personal Space"
+  },
+  "E": {
+   "base": 130.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 13,
+   "name": "Looming Darkness"
+  },
+  "R": {
+   "base": 525.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 140,
+   "name": "Shadow Surge"
+  }
+ },
+ "Vi": {
+  "Q": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.5,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Physical Damage",
+   "cooldown": 12,
+   "name": "Vault Breaker"
+  },
+  "E": {
+   "base": 90.0,
+   "ad_ratio": 1.1,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 1,
+   "name": "Relentless Force"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.9,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 140,
+   "name": "Cease and Desist"
+  }
+ },
+ "Viego": {
+  "Q": {
+   "base": 180.0,
+   "ad_ratio": 1.4,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Maximum Monster Damage",
+   "cooldown": 5,
+   "name": "Blade of the Ruined King"
+  },
+  "W": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 8,
+   "name": "Spectral Maw"
+  }
+ },
+ "Viktor": {
+  "Q": {
+   "base": 240.0,
+   "ad_ratio": 1.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 9,
+   "name": "Siphon Power"
+  },
+  "E": {
+   "base": 370.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.3,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 12,
+   "name": "Hextech Ray"
+  },
+  "R": {
+   "base": 1120.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 2.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 120,
+   "name": "Arcane Storm"
+  }
+ },
+ "Vladimir": {
+  "Q": {
+   "base": 296.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.11,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Increased Damage",
+   "cooldown": 9,
+   "name": "Transfusion"
+  },
+  "W": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 28,
+   "name": "Sanguine Pool"
+  },
+  "E": {
+   "base": 180.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Magic Damage",
+   "cooldown": 13,
+   "name": "Tides of Blood"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic damage",
+   "cooldown": 120,
+   "name": "Hemoplague"
+  }
+ },
+ "Volibear": {
+  "Q": {
+   "base": 90.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.2,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Bonus Physical Damage",
+   "cooldown": 14,
+   "name": "Thundering Smash"
+  },
+  "W": {
+   "base": 105.0,
+   "ad_ratio": 1.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 5,
+   "name": "Frenzied Maul"
+  },
+  "E": {
+   "base": 200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 14,
+   "name": "Sky Splitter"
+  },
+  "R": {
+   "base": 700.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.25,
+   "bonus_ad_ratio": 2.5,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 160,
+   "name": "Stormbringer"
+  }
+ },
+ "Warwick": {
+  "Q": {
+   "base": 210.0,
+   "ad_ratio": 1.2,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Monster Damage",
+   "cooldown": 8,
+   "name": "Jaws of the Beast"
+  },
+  "R": {
+   "base": 525.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.67,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 110,
+   "name": "Infinite Duress"
+  }
+ },
+ "MonkeyKing": {
+  "Q": {
+   "base": 120.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.55,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Bonus Physical Damage",
+   "cooldown": 8,
+   "name": "Crushing Blow"
+  },
+  "E": {
+   "base": 200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 10,
+   "name": "Nimbus Strike"
+  }
+ },
+ "Xayah": {
+  "Q": {
+   "base": 210.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 10,
+   "name": "Double Daggers"
+  },
+  "E": {
+   "base": 95.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.6,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage Per Feather",
+   "cooldown": 12,
+   "name": "Bladecaller"
+  },
+  "R": {
+   "base": 400.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 140,
+   "name": "Featherstorm"
+  }
+ },
+ "Xerath": {
+  "Q": {
+   "base": 235.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 9,
+   "name": "Arcanopulse"
+  },
+  "W": {
+   "base": 316.73,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.08355,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Increased Damage",
+   "cooldown": 14,
+   "name": "Eye of Destruction"
+  },
+  "E": {
+   "base": 190.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.45,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 13,
+   "name": "Shocking Orb"
+  },
+  "R": {
+   "base": 1620.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 2.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 130,
+   "name": "Rite of the Arcane"
+  }
+ },
+ "XinZhao": {
+  "Q": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.2,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Bonus Physical Damage",
+   "cooldown": 7,
+   "name": "Three Talon Strike"
+  },
+  "W": {
+   "base": 260.0,
+   "ad_ratio": 1.2,
+   "ap_ratio": 0.65,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 12,
+   "name": "Wind Becomes Lightning"
+  },
+  "E": {
+   "base": 150.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 11,
+   "name": "Audacious Charge"
+  },
+  "R": {
+   "base": 275.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.1,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 120,
+   "name": "Crescent Guard"
+  }
+ },
+ "Yasuo": {
+  "Q": {
+   "base": 120.0,
+   "ad_ratio": 1.05,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 4,
+   "name": "Steel Tempest"
+  },
+  "E": {
+   "base": 260.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.2,
+   "bonus_ad_ratio": 0.4,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Combined Damage",
+   "cooldown": 0.5,
+   "name": "Sweeping Blade"
+  },
+  "R": {
+   "base": 500.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.5,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 70,
+   "name": "Last Breath"
+  }
+ },
+ "Yone": {
+  "Q": {
+   "base": 120.0,
+   "ad_ratio": 1.05,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 4,
+   "name": "Mortal Steel"
+  },
+  "W": {
+   "base": 50.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "OTHER_DAMAGE",
+   "attr": "Total Mixed Damage",
+   "cooldown": 14,
+   "name": "Spirit Cleave"
+  },
+  "R": {
+   "base": 600.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.8,
+   "damage_type": "OTHER_DAMAGE",
+   "attr": "Total Mixed Damage",
+   "cooldown": 120,
+   "name": "Fate Sealed"
+  }
+ },
+ "Yorick": {
+  "Q": {
+   "base": 110.0,
+   "ad_ratio": 0.5,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Bonus Physical Damage",
+   "cooldown": 6,
+   "name": "Last Rites"
+  },
+  "E": {
+   "base": 210.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Minimum Minion Damage",
+   "cooldown": 12,
+   "name": "Mourning Mist"
+  }
+ },
+ "Yunara": {
+  "Q": {
+   "base": 125.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "OTHER_DAMAGE",
+   "attr": "Combined Increased Minion Damage",
+   "cooldown": 0.0,
+   "name": "Cultivation of Spirit"
+  },
+  "W": {
+   "base": 105.0,
+   "ad_ratio": 0.85,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Initial Magic Damage",
+   "cooldown": 10,
+   "name": "Arc of Judgment"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "",
+   "attr": "Arc of Ruin Base Damage",
+   "cooldown": 100,
+   "name": "Transcend One's Self"
+  }
+ },
+ "Yuumi": {
+  "Q": {
+   "base": 380.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.3,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Increased Damage",
+   "cooldown": 6.5,
+   "name": "Prowling Projectile"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 120,
+   "name": "Final Chapter"
+  }
+ },
+ "Zac": {
+  "Q": {
+   "base": 200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 14,
+   "name": "Stretching Strikes"
+  },
+  "W": {
+   "base": 280.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Capped Non-Champion Damage",
+   "cooldown": 5,
+   "name": "Unstable Matter"
+  },
+  "E": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 22,
+   "name": "Elastic Slingshot"
+  },
+  "R": {
+   "base": 700.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 120,
+   "name": "Let's Bounce!"
+  }
+ },
+ "Zed": {
+  "Q": {
+   "base": 240.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 6,
+   "name": "Razor Shuriken"
+  },
+  "E": {
+   "base": 170.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.8,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 5,
+   "name": "Shadow Slash"
+  }
+ },
+ "Zeri": {
+  "Q": {
+   "base": 23.0,
+   "ad_ratio": 1.2,
+   "ap_ratio": 0.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "PHYSICAL_DAMAGE",
+   "attr": "Total Physical Damage",
+   "cooldown": 1,
+   "name": "Burst Fire"
+  },
+  "W": {
+   "base": 190.0,
+   "ad_ratio": 1.3,
+   "ap_ratio": 0.25,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Physical Damage",
+   "cooldown": 12,
+   "name": "Ultrashock Laser"
+  },
+  "E": {
+   "base": 28.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.2,
+   "bonus_ad_ratio": 0.12,
+   "damage_type": "",
+   "attr": "Burst Fire Bonus Magic Damage",
+   "cooldown": 22,
+   "name": "Spark Surge"
+  },
+  "R": {
+   "base": 400.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.1,
+   "bonus_ad_ratio": 1.0,
+   "damage_type": "OTHER_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 80,
+   "name": "Lightning Crash"
+  }
+ },
+ "Ziggs": {
+  "Q": {
+   "base": 280.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.8,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 6,
+   "name": "Bouncing Bomb"
+  },
+  "W": {
+   "base": 210.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 20,
+   "name": "Satchel Charge"
+  },
+  "E": {
+   "base": 950.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 2.25,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Total Magic Damage",
+   "cooldown": 16,
+   "name": "Hexplosive Minefield"
+  },
+  "R": {
+   "base": 700.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.0,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Epicenter Magic Damage",
+   "cooldown": 120,
+   "name": "Mega Inferno Bomb"
+  }
+ },
+ "Zilean": {
+  "Q": {
+   "base": 300.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 10,
+   "name": "Time Bomb"
+  }
+ },
+ "Zoe": {
+  "Q": {
+   "base": 550.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 1.5,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Magic Damage",
+   "cooldown": 8.5,
+   "name": "Paddle Star!"
+  },
+  "W": {
+   "base": 180.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.45,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Total Magic Damage",
+   "cooldown": 0.25,
+   "name": "Spell Thief"
+  },
+  "E": {
+   "base": 460.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.9,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Maximum Mixed Damage",
+   "cooldown": 16,
+   "name": "Sleepy Trouble Bubble"
+  }
+ },
+ "Zyra": {
+  "Q": {
+   "base": 220.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.65,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 7,
+   "name": "Deadly Spines"
+  },
+  "E": {
+   "base": 200.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.6,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 12,
+   "name": "Grasping Roots"
+  },
+  "R": {
+   "base": 350.0,
+   "ad_ratio": 0.0,
+   "ap_ratio": 0.7,
+   "bonus_ad_ratio": 0.0,
+   "damage_type": "MAGIC_DAMAGE",
+   "attr": "Magic Damage",
+   "cooldown": 110,
+   "name": "Stranglethorns"
+  }
+ }
+}

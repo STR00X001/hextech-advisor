@@ -1,0 +1,4703 @@
+[
+ {
+  "key": "Neeko",
+  "id": 518,
+  "name": "万花通灵",
+  "short": "妮蔻",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "hp": 610,
+  "hp_lvl": 104,
+  "mp": 450,
+  "mp_lvl": 30,
+  "ad": 48,
+  "ad_lvl": 2.5,
+  "armor": 21,
+  "armor_lvl": 5.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 3.5,
+  "ms": 340,
+  "range": 550
+ },
+ {
+  "key": "Skarner",
+  "id": 72,
+  "name": "上古领主",
+  "short": "斯卡纳",
+  "tags": [
+   "Tank",
+   "Fighter"
+  ],
+  "roles": [
+   "tank",
+   "fighter"
+  ],
+  "hp": 630,
+  "hp_lvl": 110,
+  "mp": 320,
+  "mp_lvl": 40,
+  "ad": 63,
+  "ad_lvl": 3,
+  "armor": 33,
+  "armor_lvl": 4.5,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 2.0,
+  "ms": 335,
+  "range": 150
+ },
+ {
+  "key": "Pantheon",
+  "id": 80,
+  "name": "不屈之枪",
+  "short": "潘森",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 650,
+  "hp_lvl": 109,
+  "mp": 317,
+  "mp_lvl": 31,
+  "ad": 64,
+  "ad_lvl": 3.3,
+  "armor": 40,
+  "armor_lvl": 4.95,
+  "mr": 28,
+  "mr_lvl": 2.05,
+  "as": 0.658,
+  "as_pct_lvl": 2.95,
+  "ms": 345,
+  "range": 175
+ },
+ {
+  "key": "Volibear",
+  "id": 106,
+  "name": "不灭狂雷",
+  "short": "沃利贝尔",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 650,
+  "hp_lvl": 104,
+  "mp": 350,
+  "mp_lvl": 70,
+  "ad": 60,
+  "ad_lvl": 3.5,
+  "armor": 31,
+  "armor_lvl": 5.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 2.0,
+  "ms": 340,
+  "range": 150
+ },
+ {
+  "key": "Yunara",
+  "id": 804,
+  "name": "不破之誓",
+  "short": "芸阿娜",
+  "tags": [
+   "Marksman"
+  ],
+  "roles": [
+   "marksman"
+  ],
+  "hp": 600,
+  "hp_lvl": 110,
+  "mp": 275,
+  "mp_lvl": 45,
+  "ad": 56,
+  "ad_lvl": 2.5,
+  "armor": 25,
+  "armor_lvl": 4.4,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.65,
+  "as_pct_lvl": 2.0,
+  "ms": 325,
+  "range": 575
+ },
+ {
+  "key": "Katarina",
+  "id": 55,
+  "name": "不祥之刃",
+  "short": "卡特琳娜",
+  "tags": [
+   "Assassin",
+   "Mage"
+  ],
+  "roles": [
+   "assassin",
+   "mage"
+  ],
+  "hp": 672,
+  "hp_lvl": 108,
+  "mp": 0,
+  "mp_lvl": 0,
+  "ad": 58,
+  "ad_lvl": 3.2,
+  "armor": 28,
+  "armor_lvl": 4.7,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.658,
+  "as_pct_lvl": 2.74,
+  "ms": 335,
+  "range": 125
+ },
+ {
+  "key": "Nilah",
+  "id": 895,
+  "name": "不羁之悦",
+  "short": "尼菈",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 570,
+  "hp_lvl": 101,
+  "mp": 350,
+  "mp_lvl": 35,
+  "ad": 60,
+  "ad_lvl": 2,
+  "armor": 27,
+  "armor_lvl": 4.5,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.697,
+  "as_pct_lvl": 1.25,
+  "ms": 340,
+  "range": 225
+ },
+ {
+  "key": "Ahri",
+  "id": 103,
+  "name": "九尾妖狐",
+  "short": "阿狸",
+  "tags": [
+   "Mage",
+   "Assassin"
+  ],
+  "roles": [
+   "mage",
+   "assassin"
+  ],
+  "hp": 590,
+  "hp_lvl": 104,
+  "mp": 418,
+  "mp_lvl": 25,
+  "ad": 53,
+  "ad_lvl": 3,
+  "armor": 21,
+  "armor_lvl": 4.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.668,
+  "as_pct_lvl": 2.2,
+  "ms": 330,
+  "range": 550
+ },
+ {
+  "key": "Sion",
+  "id": 14,
+  "name": "亡灵战神",
+  "short": "赛恩",
+  "tags": [
+   "Tank",
+   "Fighter"
+  ],
+  "roles": [
+   "tank",
+   "fighter"
+  ],
+  "hp": 655,
+  "hp_lvl": 87,
+  "mp": 400,
+  "mp_lvl": 52,
+  "ad": 68,
+  "ad_lvl": 4,
+  "armor": 36,
+  "armor_lvl": 4.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.679,
+  "as_pct_lvl": 1.3,
+  "ms": 345,
+  "range": 175
+ },
+ {
+  "key": "Lulu",
+  "id": 117,
+  "name": "仙灵女巫",
+  "short": "璐璐",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "hp": 565,
+  "hp_lvl": 92,
+  "mp": 350,
+  "mp_lvl": 55,
+  "ad": 47,
+  "ad_lvl": 2.6,
+  "armor": 26,
+  "armor_lvl": 4.6,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 2.25,
+  "ms": 330,
+  "range": 550
+ },
+ {
+  "key": "Soraka",
+  "id": 16,
+  "name": "众星之子",
+  "short": "索拉卡",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "hp": 605,
+  "hp_lvl": 88,
+  "mp": 425,
+  "mp_lvl": 40,
+  "ad": 50,
+  "ad_lvl": 3,
+  "armor": 32,
+  "armor_lvl": 5,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 2.14,
+  "ms": 325,
+  "range": 550
+ },
+ {
+  "key": "Rengar",
+  "id": 107,
+  "name": "傲之追猎者",
+  "short": "雷恩加尔",
+  "tags": [
+   "Assassin",
+   "Fighter"
+  ],
+  "roles": [
+   "assassin",
+   "fighter"
+  ],
+  "hp": 590,
+  "hp_lvl": 104,
+  "mp": 4,
+  "mp_lvl": 0,
+  "ad": 68,
+  "ad_lvl": 3,
+  "armor": 34,
+  "armor_lvl": 4.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.667,
+  "as_pct_lvl": 3.0,
+  "ms": 345,
+  "range": 125
+ },
+ {
+  "key": "Qiyana",
+  "id": 246,
+  "name": "元素女皇",
+  "short": "奇亚娜",
+  "tags": [
+   "Assassin"
+  ],
+  "roles": [
+   "assassin"
+  ],
+  "hp": 590,
+  "hp_lvl": 124,
+  "mp": 375,
+  "mp_lvl": 60,
+  "ad": 66,
+  "ad_lvl": 3.1,
+  "armor": 31,
+  "armor_lvl": 4.7,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.688,
+  "as_pct_lvl": 2.1,
+  "ms": 335,
+  "range": 150
+ },
+ {
+  "key": "Lux",
+  "id": 99,
+  "name": "光辉女郎",
+  "short": "拉克丝",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "hp": 580,
+  "hp_lvl": 99,
+  "mp": 480,
+  "mp_lvl": 23.5,
+  "ad": 54,
+  "ad_lvl": 3.3,
+  "armor": 21,
+  "armor_lvl": 5.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.669,
+  "as_pct_lvl": 3.0,
+  "ms": 330,
+  "range": 550
+ },
+ {
+  "key": "Udyr",
+  "id": 77,
+  "name": "兽灵行者",
+  "short": "乌迪尔",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 664,
+  "hp_lvl": 92,
+  "mp": 271,
+  "mp_lvl": 50,
+  "ad": 62,
+  "ad_lvl": 4,
+  "armor": 31,
+  "armor_lvl": 4.7,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.65,
+  "as_pct_lvl": 3.0,
+  "ms": 350,
+  "range": 125
+ },
+ {
+  "key": "Anivia",
+  "id": 34,
+  "name": "冰晶凤凰",
+  "short": "艾尼维亚",
+  "tags": [
+   "Mage"
+  ],
+  "roles": [
+   "mage"
+  ],
+  "hp": 550,
+  "hp_lvl": 92,
+  "mp": 495,
+  "mp_lvl": 45,
+  "ad": 51,
+  "ad_lvl": 3.2,
+  "armor": 21,
+  "armor_lvl": 4.5,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 1.68,
+  "ms": 325,
+  "range": 600
+ },
+ {
+  "key": "Lissandra",
+  "id": 127,
+  "name": "冰霜女巫",
+  "short": "丽桑卓",
+  "tags": [
+   "Mage"
+  ],
+  "roles": [
+   "mage"
+  ],
+  "hp": 620,
+  "hp_lvl": 110,
+  "mp": 475,
+  "mp_lvl": 30,
+  "ad": 55,
+  "ad_lvl": 2.7,
+  "armor": 22,
+  "armor_lvl": 4.9,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.656,
+  "as_pct_lvl": 1.5,
+  "ms": 325,
+  "range": 550
+ },
+ {
+  "key": "Talon",
+  "id": 91,
+  "name": "刀锋之影",
+  "short": "泰隆",
+  "tags": [
+   "Assassin"
+  ],
+  "roles": [
+   "assassin"
+  ],
+  "hp": 658,
+  "hp_lvl": 109,
+  "mp": 400,
+  "mp_lvl": 37,
+  "ad": 68,
+  "ad_lvl": 3.1,
+  "armor": 30,
+  "armor_lvl": 4.7,
+  "mr": 36,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 2.9,
+  "ms": 335,
+  "range": 125
+ },
+ {
+  "key": "Irelia",
+  "id": 39,
+  "name": "刀锋舞者",
+  "short": "艾瑞莉娅",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 630,
+  "hp_lvl": 115,
+  "mp": 350,
+  "mp_lvl": 50,
+  "ad": 65,
+  "ad_lvl": 3.5,
+  "armor": 36,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 2.05,
+  "as": 0.656,
+  "as_pct_lvl": 2.5,
+  "ms": 335,
+  "range": 200
+ },
+ {
+  "key": "Sejuani",
+  "id": 113,
+  "name": "北地之怒",
+  "short": "瑟庄妮",
+  "tags": [
+   "Tank"
+  ],
+  "roles": [
+   "tank"
+  ],
+  "hp": 630,
+  "hp_lvl": 114,
+  "mp": 400,
+  "mp_lvl": 40,
+  "ad": 66,
+  "ad_lvl": 4,
+  "armor": 34,
+  "armor_lvl": 5.45,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.688,
+  "as_pct_lvl": 3.5,
+  "ms": 340,
+  "range": 150
+ },
+ {
+  "key": "TwistedFate",
+  "id": 4,
+  "name": "卡牌大师",
+  "short": "崔斯特",
+  "tags": [
+   "Mage",
+   "Marksman"
+  ],
+  "roles": [
+   "mage",
+   "marksman"
+  ],
+  "hp": 604,
+  "hp_lvl": 108,
+  "mp": 333,
+  "mp_lvl": 39,
+  "ad": 52,
+  "ad_lvl": 2.5,
+  "armor": 24,
+  "armor_lvl": 4.35,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 2.5,
+  "ms": 330,
+  "range": 525
+ },
+ {
+  "key": "Aurora",
+  "id": 893,
+  "name": "双界灵兔",
+  "short": "阿萝拉",
+  "tags": [
+   "Mage",
+   "Assassin"
+  ],
+  "roles": [
+   "mage",
+   "assassin"
+  ],
+  "hp": 607,
+  "hp_lvl": 110,
+  "mp": 475,
+  "mp_lvl": 30,
+  "ad": 53,
+  "ad_lvl": 3,
+  "armor": 23,
+  "armor_lvl": 4.5,
+  "mr": 32,
+  "mr_lvl": 1.3,
+  "as": 0.668,
+  "as_pct_lvl": 2.0,
+  "ms": 335,
+  "range": 550
+ },
+ {
+  "key": "Orianna",
+  "id": 61,
+  "name": "发条魔灵",
+  "short": "奥莉安娜",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "hp": 585,
+  "hp_lvl": 110,
+  "mp": 418,
+  "mp_lvl": 25,
+  "ad": 44,
+  "ad_lvl": 2.6,
+  "armor": 20,
+  "armor_lvl": 4.2,
+  "mr": 26,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 3.5,
+  "ms": 325,
+  "range": 525
+ },
+ {
+  "key": "Lillia",
+  "id": 876,
+  "name": "含羞蓓蕾",
+  "short": "莉莉娅",
+  "tags": [
+   "Fighter",
+   "Mage"
+  ],
+  "roles": [
+   "fighter",
+   "mage"
+  ],
+  "hp": 605,
+  "hp_lvl": 105,
+  "mp": 410,
+  "mp_lvl": 50,
+  "ad": 61,
+  "ad_lvl": 3.1,
+  "armor": 22,
+  "armor_lvl": 4.5,
+  "mr": 32,
+  "mr_lvl": 1.55,
+  "as": 0.625,
+  "as_pct_lvl": 2.7,
+  "ms": 330,
+  "range": 325
+ },
+ {
+  "key": "Nami",
+  "id": 267,
+  "name": "唤潮鲛姬",
+  "short": "娜美",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "hp": 560,
+  "hp_lvl": 88,
+  "mp": 365,
+  "mp_lvl": 43,
+  "ad": 54,
+  "ad_lvl": 3.1,
+  "armor": 29,
+  "armor_lvl": 5.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.644,
+  "as_pct_lvl": 2.61,
+  "ms": 335,
+  "range": 550
+ },
+ {
+  "key": "Lucian",
+  "id": 236,
+  "name": "圣枪游侠",
+  "short": "卢锡安",
+  "tags": [
+   "Marksman",
+   "Assassin"
+  ],
+  "roles": [
+   "marksman",
+   "assassin"
+  ],
+  "hp": 641,
+  "hp_lvl": 100,
+  "mp": 320,
+  "mp_lvl": 43,
+  "ad": 60,
+  "ad_lvl": 2.9,
+  "armor": 28,
+  "armor_lvl": 4.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.638,
+  "as_pct_lvl": 2.5,
+  "ms": 335,
+  "range": 500
+ },
+ {
+  "key": "Poppy",
+  "id": 78,
+  "name": "圣锤之毅",
+  "short": "波比",
+  "tags": [
+   "Tank",
+   "Fighter"
+  ],
+  "roles": [
+   "tank",
+   "fighter"
+  ],
+  "hp": 610,
+  "hp_lvl": 110,
+  "mp": 280,
+  "mp_lvl": 40,
+  "ad": 60,
+  "ad_lvl": 4,
+  "armor": 35,
+  "armor_lvl": 5,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.658,
+  "as_pct_lvl": 2.5,
+  "ms": 345,
+  "range": 125
+ },
+ {
+  "key": "Morgana",
+  "id": 25,
+  "name": "堕落天使",
+  "short": "莫甘娜",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "hp": 630,
+  "hp_lvl": 104,
+  "mp": 340,
+  "mp_lvl": 60,
+  "ad": 56,
+  "ad_lvl": 3.5,
+  "armor": 25,
+  "armor_lvl": 5,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 1.53,
+  "ms": 335,
+  "range": 450
+ },
+ {
+  "key": "Kalista",
+  "id": 429,
+  "name": "复仇之矛",
+  "short": "卡莉丝塔",
+  "tags": [
+   "Marksman"
+  ],
+  "roles": [
+   "marksman"
+  ],
+  "hp": 560,
+  "hp_lvl": 114,
+  "mp": 300,
+  "mp_lvl": 45,
+  "ad": 57,
+  "ad_lvl": 4,
+  "armor": 24,
+  "armor_lvl": 5.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.694,
+  "as_pct_lvl": 4.5,
+  "ms": 330,
+  "range": 525
+ },
+ {
+  "key": "Brand",
+  "id": 63,
+  "name": "复仇焰魂",
+  "short": "布兰德",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "hp": 570,
+  "hp_lvl": 105,
+  "mp": 469,
+  "mp_lvl": 21,
+  "ad": 57,
+  "ad_lvl": 3,
+  "armor": 27,
+  "armor_lvl": 4.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.681,
+  "as_pct_lvl": 2.0,
+  "ms": 340,
+  "range": 550
+ },
+ {
+  "key": "Heimerdinger",
+  "id": 74,
+  "name": "大发明家",
+  "short": "黑默丁格",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "hp": 558,
+  "hp_lvl": 101,
+  "mp": 385,
+  "mp_lvl": 20,
+  "ad": 56,
+  "ad_lvl": 2.7,
+  "armor": 19,
+  "armor_lvl": 4.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 1.36,
+  "ms": 340,
+  "range": 550
+ },
+ {
+  "key": "Karma",
+  "id": 43,
+  "name": "天启者",
+  "short": "卡尔玛",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "hp": 630,
+  "hp_lvl": 109,
+  "mp": 374,
+  "mp_lvl": 40,
+  "ad": 51,
+  "ad_lvl": 3.3,
+  "armor": 28,
+  "armor_lvl": 5,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 2.3,
+  "ms": 335,
+  "range": 525
+ },
+ {
+  "key": "Viktor",
+  "id": 112,
+  "name": "奥术先驱",
+  "short": "维克托",
+  "tags": [
+   "Mage"
+  ],
+  "roles": [
+   "mage"
+  ],
+  "hp": 600,
+  "hp_lvl": 100,
+  "mp": 405,
+  "mp_lvl": 45,
+  "ad": 53,
+  "ad_lvl": 3,
+  "armor": 23,
+  "armor_lvl": 4.4,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 2.11,
+  "ms": 335,
+  "range": 525
+ },
+ {
+  "key": "Ashe",
+  "id": 22,
+  "name": "寒冰射手",
+  "short": "艾希",
+  "tags": [
+   "Marksman",
+   "Support"
+  ],
+  "roles": [
+   "marksman",
+   "support"
+  ],
+  "hp": 610,
+  "hp_lvl": 101,
+  "mp": 280,
+  "mp_lvl": 35,
+  "ad": 59,
+  "ad_lvl": 2.95,
+  "armor": 26,
+  "armor_lvl": 4.6,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 3.0,
+  "ms": 325,
+  "range": 600
+ },
+ {
+  "key": "Yone",
+  "id": 777,
+  "name": "封魔剑魂",
+  "short": "永恩",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 620,
+  "hp_lvl": 105,
+  "mp": 500,
+  "mp_lvl": 0,
+  "ad": 60,
+  "ad_lvl": 2,
+  "armor": 33,
+  "armor_lvl": 4.6,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 3.5,
+  "ms": 345,
+  "range": 175
+ },
+ {
+  "key": "Ornn",
+  "id": 516,
+  "name": "山隐之焰",
+  "short": "奥恩",
+  "tags": [
+   "Tank"
+  ],
+  "roles": [
+   "tank"
+  ],
+  "hp": 660,
+  "hp_lvl": 109,
+  "mp": 341,
+  "mp_lvl": 65,
+  "ad": 69,
+  "ad_lvl": 3.5,
+  "armor": 33,
+  "armor_lvl": 5.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 2.0,
+  "ms": 335,
+  "range": 175
+ },
+ {
+  "key": "Taliyah",
+  "id": 163,
+  "name": "岩雀",
+  "short": "塔莉垭",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "hp": 550,
+  "hp_lvl": 104,
+  "mp": 470,
+  "mp_lvl": 30,
+  "ad": 58,
+  "ad_lvl": 3.3,
+  "armor": 18,
+  "armor_lvl": 4.7,
+  "mr": 28,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 1.36,
+  "ms": 330,
+  "range": 525
+ },
+ {
+  "key": "Trundle",
+  "id": 48,
+  "name": "巨魔之王",
+  "short": "特朗德尔",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 650,
+  "hp_lvl": 110,
+  "mp": 340,
+  "mp_lvl": 45,
+  "ad": 68,
+  "ad_lvl": 4,
+  "armor": 37,
+  "armor_lvl": 3.9,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.67,
+  "as_pct_lvl": 2.9,
+  "ms": 350,
+  "range": 175
+ },
+ {
+  "key": "Rakan",
+  "id": 497,
+  "name": "幻翎",
+  "short": "洛",
+  "tags": [
+   "Support"
+  ],
+  "roles": [
+   "support"
+  ],
+  "hp": 610,
+  "hp_lvl": 99,
+  "mp": 315,
+  "mp_lvl": 50,
+  "ad": 62,
+  "ad_lvl": 3.5,
+  "armor": 30,
+  "armor_lvl": 4.9,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.635,
+  "as_pct_lvl": 3.0,
+  "ms": 335,
+  "range": 300
+ },
+ {
+  "key": "Hwei",
+  "id": 910,
+  "name": "异画师",
+  "short": "彗",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "hp": 580,
+  "hp_lvl": 109,
+  "mp": 480,
+  "mp_lvl": 30,
+  "ad": 54,
+  "ad_lvl": 3.3,
+  "armor": 21,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.69,
+  "as_pct_lvl": 2.5,
+  "ms": 330,
+  "range": 550
+ },
+ {
+  "key": "Braum",
+  "id": 201,
+  "name": "弗雷尔卓德之心",
+  "short": "布隆",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "hp": 610,
+  "hp_lvl": 112,
+  "mp": 311,
+  "mp_lvl": 45,
+  "ad": 55,
+  "ad_lvl": 3.2,
+  "armor": 35,
+  "armor_lvl": 5,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.644,
+  "as_pct_lvl": 3.5,
+  "ms": 335,
+  "range": 125
+ },
+ {
+  "key": "Akshan",
+  "id": 166,
+  "name": "影哨",
+  "short": "阿克尚",
+  "tags": [
+   "Marksman",
+   "Assassin"
+  ],
+  "roles": [
+   "marksman",
+   "assassin"
+  ],
+  "hp": 630,
+  "hp_lvl": 107,
+  "mp": 350,
+  "mp_lvl": 40,
+  "ad": 52,
+  "ad_lvl": 3,
+  "armor": 26,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.638,
+  "as_pct_lvl": 4.0,
+  "ms": 330,
+  "range": 500
+ },
+ {
+  "key": "Zed",
+  "id": 238,
+  "name": "影流之主",
+  "short": "劫",
+  "tags": [
+   "Assassin"
+  ],
+  "roles": [
+   "assassin"
+  ],
+  "hp": 654,
+  "hp_lvl": 99,
+  "mp": 200,
+  "mp_lvl": 0,
+  "ad": 63,
+  "ad_lvl": 3.4,
+  "armor": 32,
+  "armor_lvl": 4.7,
+  "mr": 29,
+  "mr_lvl": 2.05,
+  "as": 0.651,
+  "as_pct_lvl": 3.3,
+  "ms": 345,
+  "range": 125
+ },
+ {
+  "key": "Kayn",
+  "id": 141,
+  "name": "影流之镰",
+  "short": "凯隐",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 655,
+  "hp_lvl": 103,
+  "mp": 410,
+  "mp_lvl": 50,
+  "ad": 68,
+  "ad_lvl": 3.3,
+  "armor": 38,
+  "armor_lvl": 4.5,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.669,
+  "as_pct_lvl": 2.7,
+  "ms": 340,
+  "range": 175
+ },
+ {
+  "key": "Garen",
+  "id": 86,
+  "name": "德玛西亚之力",
+  "short": "盖伦",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 690,
+  "hp_lvl": 98,
+  "mp": 0,
+  "mp_lvl": 0,
+  "ad": 69,
+  "ad_lvl": 4.5,
+  "armor": 38,
+  "armor_lvl": 4.2,
+  "mr": 32,
+  "mr_lvl": 1.55,
+  "as": 0.625,
+  "as_pct_lvl": 3.65,
+  "ms": 340,
+  "range": 175
+ },
+ {
+  "key": "Quinn",
+  "id": 133,
+  "name": "德玛西亚之翼",
+  "short": "奎因",
+  "tags": [
+   "Marksman",
+   "Assassin"
+  ],
+  "roles": [
+   "marksman",
+   "assassin"
+  ],
+  "hp": 565,
+  "hp_lvl": 107,
+  "mp": 269,
+  "mp_lvl": 35,
+  "ad": 59,
+  "ad_lvl": 2.7,
+  "armor": 28,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.668,
+  "as_pct_lvl": 3.1,
+  "ms": 330,
+  "range": 525
+ },
+ {
+  "key": "JarvanIV",
+  "id": 59,
+  "name": "德玛西亚皇子",
+  "short": "嘉文四世",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 640,
+  "hp_lvl": 104,
+  "mp": 300,
+  "mp_lvl": 55,
+  "ad": 64,
+  "ad_lvl": 3,
+  "armor": 36,
+  "armor_lvl": 5.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.658,
+  "as_pct_lvl": 2.5,
+  "ms": 340,
+  "range": 175
+ },
+ {
+  "key": "XinZhao",
+  "id": 5,
+  "name": "德邦总管",
+  "short": "赵信",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 640,
+  "hp_lvl": 106,
+  "mp": 274,
+  "mp_lvl": 55,
+  "ad": 63,
+  "ad_lvl": 3,
+  "armor": 35,
+  "armor_lvl": 4.4,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.645,
+  "as_pct_lvl": 3.5,
+  "ms": 345,
+  "range": 175
+ },
+ {
+  "key": "Shaco",
+  "id": 35,
+  "name": "恶魔小丑",
+  "short": "萨科",
+  "tags": [
+   "Assassin"
+  ],
+  "roles": [
+   "assassin"
+  ],
+  "hp": 630,
+  "hp_lvl": 99,
+  "mp": 297,
+  "mp_lvl": 40,
+  "ad": 63,
+  "ad_lvl": 3,
+  "armor": 30,
+  "armor_lvl": 4,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.694,
+  "as_pct_lvl": 3.0,
+  "ms": 345,
+  "range": 125
+ },
+ {
+  "key": "Varus",
+  "id": 110,
+  "name": "惩戒之箭",
+  "short": "韦鲁斯",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "hp": 600,
+  "hp_lvl": 105,
+  "mp": 320,
+  "mp_lvl": 40,
+  "ad": 59,
+  "ad_lvl": 3.4,
+  "armor": 24,
+  "armor_lvl": 4.6,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 3.5,
+  "ms": 330,
+  "range": 575
+ },
+ {
+  "key": "Vex",
+  "id": 711,
+  "name": "愁云使者",
+  "short": "薇古丝",
+  "tags": [
+   "Mage"
+  ],
+  "roles": [
+   "mage"
+  ],
+  "hp": 590,
+  "hp_lvl": 104,
+  "mp": 490,
+  "mp_lvl": 32,
+  "ad": 54,
+  "ad_lvl": 2.75,
+  "armor": 23,
+  "armor_lvl": 4.45,
+  "mr": 28,
+  "mr_lvl": 1.3,
+  "as": 0.669,
+  "as_pct_lvl": 1.0,
+  "ms": 335,
+  "range": 550
+ },
+ {
+  "key": "Jhin",
+  "id": 202,
+  "name": "戏命师",
+  "short": "烬",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "hp": 655,
+  "hp_lvl": 107,
+  "mp": 300,
+  "mp_lvl": 50,
+  "ad": 59,
+  "ad_lvl": 4.4,
+  "armor": 24,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 0.0,
+  "ms": 330,
+  "range": 550
+ },
+ {
+  "key": "Hecarim",
+  "id": 120,
+  "name": "战争之影",
+  "short": "赫卡里姆",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 625,
+  "hp_lvl": 106,
+  "mp": 280,
+  "mp_lvl": 40,
+  "ad": 66,
+  "ad_lvl": 3.7,
+  "armor": 32,
+  "armor_lvl": 5.45,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.67,
+  "as_pct_lvl": 2.5,
+  "ms": 345,
+  "range": 175
+ },
+ {
+  "key": "Sivir",
+  "id": 15,
+  "name": "战争女神",
+  "short": "希维尔",
+  "tags": [
+   "Marksman"
+  ],
+  "roles": [
+   "marksman"
+  ],
+  "hp": 600,
+  "hp_lvl": 104,
+  "mp": 340,
+  "mp_lvl": 45,
+  "ad": 60,
+  "ad_lvl": 2.5,
+  "armor": 30,
+  "armor_lvl": 4.45,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 1.6,
+  "ms": 335,
+  "range": 500
+ },
+ {
+  "key": "Maokai",
+  "id": 57,
+  "name": "扭曲树精",
+  "short": "茂凯",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "hp": 665,
+  "hp_lvl": 109,
+  "mp": 375,
+  "mp_lvl": 43,
+  "ad": 64,
+  "ad_lvl": 3.3,
+  "armor": 35,
+  "armor_lvl": 5.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.8,
+  "as_pct_lvl": 2.125,
+  "ms": 335,
+  "range": 125
+ },
+ {
+  "key": "Rammus",
+  "id": 33,
+  "name": "披甲龙龟",
+  "short": "拉莫斯",
+  "tags": [
+   "Tank"
+  ],
+  "roles": [
+   "tank"
+  ],
+  "hp": 675,
+  "hp_lvl": 100,
+  "mp": 310,
+  "mp_lvl": 33,
+  "ad": 65,
+  "ad_lvl": 2.75,
+  "armor": 35,
+  "armor_lvl": 4.5,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.7,
+  "as_pct_lvl": 2.215,
+  "ms": 335,
+  "range": 125
+ },
+ {
+  "key": "Ezreal",
+  "id": 81,
+  "name": "探险家",
+  "short": "伊泽瑞尔",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "hp": 600,
+  "hp_lvl": 102,
+  "mp": 375,
+  "mp_lvl": 70,
+  "ad": 60,
+  "ad_lvl": 2.75,
+  "armor": 24,
+  "armor_lvl": 4.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 2.5,
+  "ms": 325,
+  "range": 550
+ },
+ {
+  "key": "Riven",
+  "id": 92,
+  "name": "放逐之刃",
+  "short": "锐雯",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 630,
+  "hp_lvl": 100,
+  "mp": 0,
+  "mp_lvl": 0,
+  "ad": 64,
+  "ad_lvl": 3,
+  "armor": 33,
+  "armor_lvl": 4.4,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 3.5,
+  "ms": 340,
+  "range": 125
+ },
+ {
+  "key": "Fiora",
+  "id": 114,
+  "name": "无双剑姬",
+  "short": "菲奥娜",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 620,
+  "hp_lvl": 99,
+  "mp": 300,
+  "mp_lvl": 60,
+  "ad": 66,
+  "ad_lvl": 3.3,
+  "armor": 33,
+  "armor_lvl": 4.7,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.69,
+  "as_pct_lvl": 3.2,
+  "ms": 345,
+  "range": 150
+ },
+ {
+  "key": "MasterYi",
+  "id": 11,
+  "name": "无极剑圣",
+  "short": "易",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 669,
+  "hp_lvl": 105,
+  "mp": 251,
+  "mp_lvl": 42,
+  "ad": 65,
+  "ad_lvl": 2.8,
+  "armor": 33,
+  "armor_lvl": 4.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.679,
+  "as_pct_lvl": 2.5,
+  "ms": 355,
+  "range": 175
+ },
+ {
+  "key": "Urgot",
+  "id": 6,
+  "name": "无畏战车",
+  "short": "厄加特",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 655,
+  "hp_lvl": 102,
+  "mp": 340,
+  "mp_lvl": 45,
+  "ad": 63,
+  "ad_lvl": 4,
+  "armor": 36,
+  "armor_lvl": 5,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 3.75,
+  "ms": 330,
+  "range": 350
+ },
+ {
+  "key": "Zilean",
+  "id": 26,
+  "name": "时光守护者",
+  "short": "基兰",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "hp": 574,
+  "hp_lvl": 96,
+  "mp": 452,
+  "mp_lvl": 50,
+  "ad": 52,
+  "ad_lvl": 3,
+  "armor": 24,
+  "armor_lvl": 5,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 2.13,
+  "ms": 335,
+  "range": 550
+ },
+ {
+  "key": "Ekko",
+  "id": 245,
+  "name": "时间刺客",
+  "short": "艾克",
+  "tags": [
+   "Assassin",
+   "Mage"
+  ],
+  "roles": [
+   "assassin",
+   "mage"
+  ],
+  "hp": 655,
+  "hp_lvl": 99,
+  "mp": 280,
+  "mp_lvl": 70,
+  "ad": 58,
+  "ad_lvl": 3,
+  "armor": 32,
+  "armor_lvl": 4.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.688,
+  "as_pct_lvl": 3.3,
+  "ms": 340,
+  "range": 125
+ },
+ {
+  "key": "Milio",
+  "id": 902,
+  "name": "明烛",
+  "short": "米利欧",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "hp": 560,
+  "hp_lvl": 88,
+  "mp": 365,
+  "mp_lvl": 43,
+  "ad": 48,
+  "ad_lvl": 3.2,
+  "armor": 26,
+  "armor_lvl": 4.6,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 3.0,
+  "ms": 330,
+  "range": 525
+ },
+ {
+  "key": "Bard",
+  "id": 432,
+  "name": "星界游神",
+  "short": "巴德",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "hp": 630,
+  "hp_lvl": 103,
+  "mp": 350,
+  "mp_lvl": 50,
+  "ad": 52,
+  "ad_lvl": 3,
+  "armor": 34,
+  "armor_lvl": 5,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 2.0,
+  "ms": 335,
+  "range": 500
+ },
+ {
+  "key": "Seraphine",
+  "id": 147,
+  "name": "星籁歌姬",
+  "short": "萨勒芬妮",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "hp": 570,
+  "hp_lvl": 90,
+  "mp": 360,
+  "mp_lvl": 25,
+  "ad": 50,
+  "ad_lvl": 3,
+  "armor": 26,
+  "armor_lvl": 4.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.669,
+  "as_pct_lvl": 2.0,
+  "ms": 330,
+  "range": 525
+ },
+ {
+  "key": "Vayne",
+  "id": 67,
+  "name": "暗夜猎手",
+  "short": "薇恩",
+  "tags": [
+   "Marksman",
+   "Assassin"
+  ],
+  "roles": [
+   "marksman",
+   "assassin"
+  ],
+  "hp": 550,
+  "hp_lvl": 103,
+  "mp": 232,
+  "mp_lvl": 35,
+  "ad": 60,
+  "ad_lvl": 2.35,
+  "armor": 23,
+  "armor_lvl": 4.6,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 2.8,
+  "ms": 330,
+  "range": 550
+ },
+ {
+  "key": "Aatrox",
+  "id": 266,
+  "name": "暗裔剑魔",
+  "short": "亚托克斯",
+  "tags": [
+   "Fighter"
+  ],
+  "roles": [
+   "fighter"
+  ],
+  "hp": 650,
+  "hp_lvl": 114,
+  "mp": 0,
+  "mp_lvl": 0,
+  "ad": 60,
+  "ad_lvl": 5,
+  "armor": 38,
+  "armor_lvl": 4.8,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.651,
+  "as_pct_lvl": 2.5,
+  "ms": 345,
+  "range": 175
+ },
+ {
+  "key": "Syndra",
+  "id": 134,
+  "name": "暗黑元首",
+  "short": "辛德拉",
+  "tags": [
+   "Mage"
+  ],
+  "roles": [
+   "mage"
+  ],
+  "hp": 563,
+  "hp_lvl": 104,
+  "mp": 480,
+  "mp_lvl": 40,
+  "ad": 54,
+  "ad_lvl": 2.9,
+  "armor": 25,
+  "armor_lvl": 4.6,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 2.0,
+  "ms": 330,
+  "range": 550
+ },
+ {
+  "key": "Shen",
+  "id": 98,
+  "name": "暮光之眼",
+  "short": "慎",
+  "tags": [
+   "Tank"
+  ],
+  "roles": [
+   "tank"
+  ],
+  "hp": 610,
+  "hp_lvl": 99,
+  "mp": 400,
+  "mp_lvl": 0,
+  "ad": 64,
+  "ad_lvl": 3,
+  "armor": 34,
+  "armor_lvl": 4.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.751,
+  "as_pct_lvl": 3.0,
+  "ms": 340,
+  "range": 125
+ },
+ {
+  "key": "Zoe",
+  "id": 142,
+  "name": "暮光星灵",
+  "short": "佐伊",
+  "tags": [
+   "Mage"
+  ],
+  "roles": [
+   "mage"
+  ],
+  "hp": 630,
+  "hp_lvl": 106,
+  "mp": 425,
+  "mp_lvl": 25,
+  "ad": 58,
+  "ad_lvl": 3.3,
+  "armor": 21,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 2.5,
+  "ms": 340,
+  "range": 550
+ },
+ {
+  "key": "Kled",
+  "id": 240,
+  "name": "暴怒骑士",
+  "short": "克烈",
+  "tags": [
+   "Fighter"
+  ],
+  "roles": [
+   "fighter"
+  ],
+  "hp": 410,
+  "hp_lvl": 84,
+  "mp": 100,
+  "mp_lvl": 0,
+  "ad": 65,
+  "ad_lvl": 3.5,
+  "armor": 35,
+  "armor_lvl": 5.2,
+  "mr": 28,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 3.5,
+  "ms": 305,
+  "range": 250
+ },
+ {
+  "key": "Jinx",
+  "id": 222,
+  "name": "暴走萝莉",
+  "short": "金克丝",
+  "tags": [
+   "Marksman"
+  ],
+  "roles": [
+   "marksman"
+  ],
+  "hp": 630,
+  "hp_lvl": 105,
+  "mp": 260,
+  "mp_lvl": 50,
+  "ad": 59,
+  "ad_lvl": 3.25,
+  "armor": 26,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 1.0,
+  "ms": 325,
+  "range": 525
+ },
+ {
+  "key": "Leona",
+  "id": 89,
+  "name": "曙光女神",
+  "short": "蕾欧娜",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "hp": 646,
+  "hp_lvl": 101,
+  "mp": 302,
+  "mp_lvl": 40,
+  "ad": 60,
+  "ad_lvl": 3,
+  "armor": 43,
+  "armor_lvl": 4.8,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 2.9,
+  "ms": 335,
+  "range": 125
+ },
+ {
+  "key": "Jayce",
+  "id": 126,
+  "name": "未来守护者",
+  "short": "杰斯",
+  "tags": [
+   "Fighter",
+   "Marksman"
+  ],
+  "roles": [
+   "fighter",
+   "marksman"
+  ],
+  "hp": 590,
+  "hp_lvl": 109,
+  "mp": 375,
+  "mp_lvl": 45,
+  "ad": 59,
+  "ad_lvl": 4.25,
+  "armor": 22,
+  "armor_lvl": 5,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 3.0,
+  "ms": 335,
+  "range": 125
+ },
+ {
+  "key": "Rumble",
+  "id": 68,
+  "name": "机械公敌",
+  "short": "兰博",
+  "tags": [
+   "Fighter",
+   "Mage"
+  ],
+  "roles": [
+   "fighter",
+   "mage"
+  ],
+  "hp": 655,
+  "hp_lvl": 105,
+  "mp": 150,
+  "mp_lvl": 0,
+  "ad": 64,
+  "ad_lvl": 3.2,
+  "armor": 36,
+  "armor_lvl": 4.7,
+  "mr": 28,
+  "mr_lvl": 1.55,
+  "as": 0.644,
+  "as_pct_lvl": 1.85,
+  "ms": 345,
+  "range": 125
+ },
+ {
+  "key": "Kayle",
+  "id": 10,
+  "name": "正义天使",
+  "short": "凯尔",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "hp": 670,
+  "hp_lvl": 92,
+  "mp": 330,
+  "mp_lvl": 50,
+  "ad": 50,
+  "ad_lvl": 2.5,
+  "armor": 26,
+  "armor_lvl": 4.2,
+  "mr": 22,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 1.5,
+  "ms": 335,
+  "range": 175
+ },
+ {
+  "key": "Galio",
+  "id": 3,
+  "name": "正义巨像",
+  "short": "加里奥",
+  "tags": [
+   "Tank",
+   "Mage"
+  ],
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "hp": 600,
+  "hp_lvl": 126,
+  "mp": 410,
+  "mp_lvl": 40,
+  "ad": 59,
+  "ad_lvl": 3.5,
+  "armor": 24,
+  "armor_lvl": 4.7,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 1.5,
+  "ms": 340,
+  "range": 150
+ },
+ {
+  "key": "Jax",
+  "id": 24,
+  "name": "武器大师",
+  "short": "贾克斯",
+  "tags": [
+   "Fighter"
+  ],
+  "roles": [
+   "fighter"
+  ],
+  "hp": 665,
+  "hp_lvl": 103,
+  "mp": 339,
+  "mp_lvl": 52,
+  "ad": 68,
+  "ad_lvl": 4.25,
+  "armor": 36,
+  "armor_lvl": 4.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.638,
+  "as_pct_lvl": 3.4,
+  "ms": 350,
+  "range": 125
+ },
+ {
+  "key": "Karthus",
+  "id": 30,
+  "name": "死亡颂唱者",
+  "short": "卡尔萨斯",
+  "tags": [
+   "Mage"
+  ],
+  "roles": [
+   "mage"
+  ],
+  "hp": 620,
+  "hp_lvl": 110,
+  "mp": 467,
+  "mp_lvl": 31,
+  "ad": 46,
+  "ad_lvl": 3.25,
+  "armor": 21,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 2.11,
+  "ms": 335,
+  "range": 450
+ },
+ {
+  "key": "Amumu",
+  "id": 32,
+  "name": "殇之木乃伊",
+  "short": "阿木木",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "hp": 685,
+  "hp_lvl": 94,
+  "mp": 285,
+  "mp_lvl": 40,
+  "ad": 57,
+  "ad_lvl": 3.8,
+  "armor": 33,
+  "armor_lvl": 4,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.736,
+  "as_pct_lvl": 2.18,
+  "ms": 335,
+  "range": 125
+ },
+ {
+  "key": "Aphelios",
+  "id": 523,
+  "name": "残月之肃",
+  "short": "厄斐琉斯",
+  "tags": [
+   "Marksman"
+  ],
+  "roles": [
+   "marksman"
+  ],
+  "hp": 600,
+  "hp_lvl": 102,
+  "mp": 348,
+  "mp_lvl": 42,
+  "ad": 55,
+  "ad_lvl": 2.3,
+  "armor": 26,
+  "armor_lvl": 4.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.665,
+  "as_pct_lvl": 2.1,
+  "ms": 325,
+  "range": 550
+ },
+ {
+  "key": "Nocturne",
+  "id": 56,
+  "name": "永恒梦魇",
+  "short": "魔腾",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 655,
+  "hp_lvl": 109,
+  "mp": 275,
+  "mp_lvl": 35,
+  "ad": 62,
+  "ad_lvl": 2.6,
+  "armor": 38,
+  "armor_lvl": 4.7,
+  "mr": 32,
+  "mr_lvl": 1.55,
+  "as": 0.721,
+  "as_pct_lvl": 2.7,
+  "ms": 345,
+  "range": 125
+ },
+ {
+  "key": "Kindred",
+  "id": 203,
+  "name": "永猎双子",
+  "short": "千珏",
+  "tags": [
+   "Marksman"
+  ],
+  "roles": [
+   "marksman"
+  ],
+  "hp": 595,
+  "hp_lvl": 104,
+  "mp": 300,
+  "mp_lvl": 35,
+  "ad": 65,
+  "ad_lvl": 3.25,
+  "armor": 29,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 3.5,
+  "ms": 325,
+  "range": 500
+ },
+ {
+  "key": "Nasus",
+  "id": 75,
+  "name": "沙漠死神",
+  "short": "内瑟斯",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 631,
+  "hp_lvl": 104,
+  "mp": 326,
+  "mp_lvl": 62,
+  "ad": 67,
+  "ad_lvl": 4,
+  "armor": 34,
+  "armor_lvl": 4.7,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.638,
+  "as_pct_lvl": 3.48,
+  "ms": 350,
+  "range": 125
+ },
+ {
+  "key": "Samira",
+  "id": 360,
+  "name": "沙漠玫瑰",
+  "short": "莎弥拉",
+  "tags": [
+   "Marksman",
+   "Assassin"
+  ],
+  "roles": [
+   "marksman",
+   "assassin"
+  ],
+  "hp": 630,
+  "hp_lvl": 108,
+  "mp": 349,
+  "mp_lvl": 38,
+  "ad": 57,
+  "ad_lvl": 3,
+  "armor": 26,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 3.3,
+  "ms": 335,
+  "range": 500
+ },
+ {
+  "key": "Azir",
+  "id": 268,
+  "name": "沙漠皇帝",
+  "short": "阿兹尔",
+  "tags": [
+   "Mage",
+   "Marksman"
+  ],
+  "roles": [
+   "mage",
+   "marksman"
+  ],
+  "hp": 575,
+  "hp_lvl": 119,
+  "mp": 320,
+  "mp_lvl": 40,
+  "ad": 56,
+  "ad_lvl": 3.5,
+  "armor": 25,
+  "armor_lvl": 5,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 5.0,
+  "ms": 330,
+  "range": 525
+ },
+ {
+  "key": "TahmKench",
+  "id": 223,
+  "name": "河流之王",
+  "short": "塔姆",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "hp": 640,
+  "hp_lvl": 103,
+  "mp": 325,
+  "mp_lvl": 50,
+  "ad": 56,
+  "ad_lvl": 3.2,
+  "armor": 39,
+  "armor_lvl": 4.7,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.658,
+  "as_pct_lvl": 2.5,
+  "ms": 335,
+  "range": 175
+ },
+ {
+  "key": "Graves",
+  "id": 104,
+  "name": "法外狂徒",
+  "short": "格雷福斯",
+  "tags": [
+   "Marksman"
+  ],
+  "roles": [
+   "marksman"
+  ],
+  "hp": 625,
+  "hp_lvl": 106,
+  "mp": 325,
+  "mp_lvl": 40,
+  "ad": 68,
+  "ad_lvl": 4,
+  "armor": 33,
+  "armor_lvl": 4.6,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.475,
+  "as_pct_lvl": 3.0,
+  "ms": 340,
+  "range": 425
+ },
+ {
+  "key": "Mel",
+  "id": 800,
+  "name": "流光镜影",
+  "short": "梅尔",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "hp": 630,
+  "hp_lvl": 93,
+  "mp": 480,
+  "mp_lvl": 28,
+  "ad": 54,
+  "ad_lvl": 3.3,
+  "armor": 21,
+  "armor_lvl": 5.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 2.75,
+  "ms": 330,
+  "range": 550
+ },
+ {
+  "key": "Illaoi",
+  "id": 420,
+  "name": "海兽祭司",
+  "short": "俄洛伊",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 656,
+  "hp_lvl": 115,
+  "mp": 350,
+  "mp_lvl": 50,
+  "ad": 65,
+  "ad_lvl": 5,
+  "armor": 35,
+  "armor_lvl": 5,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 2.5,
+  "ms": 350,
+  "range": 125
+ },
+ {
+  "key": "Gangplank",
+  "id": 41,
+  "name": "海洋之灾",
+  "short": "普朗克",
+  "tags": [
+   "Fighter"
+  ],
+  "roles": [
+   "fighter"
+  ],
+  "hp": 630,
+  "hp_lvl": 114,
+  "mp": 280,
+  "mp_lvl": 60,
+  "ad": 64,
+  "ad_lvl": 4.2,
+  "armor": 31,
+  "armor_lvl": 4.7,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.658,
+  "as_pct_lvl": 3.2,
+  "ms": 345,
+  "range": 125
+ },
+ {
+  "key": "Senna",
+  "id": 235,
+  "name": "涤魂圣枪",
+  "short": "赛娜",
+  "tags": [
+   "Support",
+   "Marksman"
+  ],
+  "roles": [
+   "support",
+   "marksman"
+  ],
+  "hp": 530,
+  "hp_lvl": 89,
+  "mp": 350,
+  "mp_lvl": 45,
+  "ad": 50,
+  "ad_lvl": 0,
+  "armor": 25,
+  "armor_lvl": 4,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 2.6,
+  "ms": 330,
+  "range": 600
+ },
+ {
+  "key": "Nautilus",
+  "id": 111,
+  "name": "深海泰坦",
+  "short": "诺提勒斯",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "hp": 646,
+  "hp_lvl": 100,
+  "mp": 400,
+  "mp_lvl": 47,
+  "ad": 61,
+  "ad_lvl": 3.3,
+  "armor": 39,
+  "armor_lvl": 4.95,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.706,
+  "as_pct_lvl": 1.0,
+  "ms": 325,
+  "range": 175
+ },
+ {
+  "key": "KogMaw",
+  "id": 96,
+  "name": "深渊巨口",
+  "short": "克格莫",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "hp": 635,
+  "hp_lvl": 99,
+  "mp": 325,
+  "mp_lvl": 40,
+  "ad": 61,
+  "ad_lvl": 3.1,
+  "armor": 24,
+  "armor_lvl": 4.45,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.665,
+  "as_pct_lvl": 2.65,
+  "ms": 330,
+  "range": 500
+ },
+ {
+  "key": "Fizz",
+  "id": 105,
+  "name": "潮汐海灵",
+  "short": "菲兹",
+  "tags": [
+   "Assassin",
+   "Fighter"
+  ],
+  "roles": [
+   "assassin",
+   "fighter"
+  ],
+  "hp": 640,
+  "hp_lvl": 106,
+  "mp": 317,
+  "mp_lvl": 52,
+  "ad": 58,
+  "ad_lvl": 3,
+  "armor": 22,
+  "armor_lvl": 4.6,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.658,
+  "as_pct_lvl": 3.1,
+  "ms": 335,
+  "range": 175
+ },
+ {
+  "key": "Gwen",
+  "id": 887,
+  "name": "灵罗娃娃",
+  "short": "格温",
+  "tags": [
+   "Fighter"
+  ],
+  "roles": [
+   "fighter"
+  ],
+  "hp": 600,
+  "hp_lvl": 110,
+  "mp": 330,
+  "mp_lvl": 40,
+  "ad": 63,
+  "ad_lvl": 3,
+  "armor": 36,
+  "armor_lvl": 4.9,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.69,
+  "as_pct_lvl": 2.25,
+  "ms": 340,
+  "range": 150
+ },
+ {
+  "key": "Singed",
+  "id": 27,
+  "name": "炼金术士",
+  "short": "辛吉德",
+  "tags": [
+   "Tank",
+   "Mage"
+  ],
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "hp": 650,
+  "hp_lvl": 96,
+  "mp": 330,
+  "mp_lvl": 45,
+  "ad": 63,
+  "ad_lvl": 3.4,
+  "armor": 34,
+  "armor_lvl": 4.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.7,
+  "as_pct_lvl": 1.9,
+  "ms": 345,
+  "range": 125
+ },
+ {
+  "key": "Renata",
+  "id": 888,
+  "name": "炼金男爵",
+  "short": "烈娜塔 · 戈拉斯克",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "hp": 545,
+  "hp_lvl": 94,
+  "mp": 350,
+  "mp_lvl": 50,
+  "ad": 49,
+  "ad_lvl": 3,
+  "armor": 27,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 2.11,
+  "ms": 330,
+  "range": 550
+ },
+ {
+  "key": "Smolder",
+  "id": 901,
+  "name": "炽炎雏龙",
+  "short": "斯莫德",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "hp": 575,
+  "hp_lvl": 100,
+  "mp": 300,
+  "mp_lvl": 40,
+  "ad": 60,
+  "ad_lvl": 2.3,
+  "armor": 24,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.638,
+  "as_pct_lvl": 4.0,
+  "ms": 330,
+  "range": 550
+ },
+ {
+  "key": "Malphite",
+  "id": 54,
+  "name": "熔岩巨兽",
+  "short": "墨菲特",
+  "tags": [
+   "Tank",
+   "Mage"
+  ],
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "hp": 665,
+  "hp_lvl": 104,
+  "mp": 280,
+  "mp_lvl": 60,
+  "ad": 62,
+  "ad_lvl": 4,
+  "armor": 37,
+  "armor_lvl": 4.95,
+  "mr": 28,
+  "mr_lvl": 2.05,
+  "as": 0.736,
+  "as_pct_lvl": 3.4,
+  "ms": 335,
+  "range": 125
+ },
+ {
+  "key": "Ziggs",
+  "id": 115,
+  "name": "爆破鬼才",
+  "short": "吉格斯",
+  "tags": [
+   "Mage"
+  ],
+  "roles": [
+   "mage"
+  ],
+  "hp": 606,
+  "hp_lvl": 106,
+  "mp": 480,
+  "mp_lvl": 23.5,
+  "ad": 55,
+  "ad_lvl": 3.1,
+  "armor": 21,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.656,
+  "as_pct_lvl": 2.0,
+  "ms": 325,
+  "range": 550
+ },
+ {
+  "key": "Alistar",
+  "id": 12,
+  "name": "牛头酋长",
+  "short": "阿利斯塔",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "hp": 685,
+  "hp_lvl": 120,
+  "mp": 350,
+  "mp_lvl": 40,
+  "ad": 62,
+  "ad_lvl": 3.75,
+  "armor": 40,
+  "armor_lvl": 4.7,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 2.125,
+  "ms": 330,
+  "range": 125
+ },
+ {
+  "key": "Yorick",
+  "id": 83,
+  "name": "牧魂人",
+  "short": "约里克",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 650,
+  "hp_lvl": 114,
+  "mp": 300,
+  "mp_lvl": 60,
+  "ad": 62,
+  "ad_lvl": 5,
+  "armor": 36,
+  "armor_lvl": 4.5,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 2.0,
+  "ms": 340,
+  "range": 175
+ },
+ {
+  "key": "Briar",
+  "id": 233,
+  "name": "狂厄蔷薇",
+  "short": "贝蕾亚",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 625,
+  "hp_lvl": 95,
+  "mp": 0,
+  "mp_lvl": 0,
+  "ad": 60,
+  "ad_lvl": 2.5,
+  "armor": 30,
+  "armor_lvl": 4.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.644,
+  "as_pct_lvl": 2.0,
+  "ms": 340,
+  "range": 125
+ },
+ {
+  "key": "Olaf",
+  "id": 2,
+  "name": "狂战士",
+  "short": "奥拉夫",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 645,
+  "hp_lvl": 119,
+  "mp": 316,
+  "mp_lvl": 50,
+  "ad": 68,
+  "ad_lvl": 4.7,
+  "armor": 35,
+  "armor_lvl": 4.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.72,
+  "as_pct_lvl": 2.7,
+  "ms": 350,
+  "range": 125
+ },
+ {
+  "key": "Kennen",
+  "id": 85,
+  "name": "狂暴之心",
+  "short": "凯南",
+  "tags": [
+   "Mage"
+  ],
+  "roles": [
+   "mage"
+  ],
+  "hp": 580,
+  "hp_lvl": 98,
+  "mp": 200,
+  "mp_lvl": 0,
+  "ad": 48,
+  "ad_lvl": 3.75,
+  "armor": 29,
+  "armor_lvl": 4.95,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 3.4,
+  "ms": 335,
+  "range": 550
+ },
+ {
+  "key": "Nidalee",
+  "id": 76,
+  "name": "狂野女猎手",
+  "short": "奈德丽",
+  "tags": [
+   "Assassin",
+   "Mage"
+  ],
+  "roles": [
+   "assassin",
+   "mage"
+  ],
+  "hp": 610,
+  "hp_lvl": 109,
+  "mp": 295,
+  "mp_lvl": 45,
+  "ad": 58,
+  "ad_lvl": 3.5,
+  "armor": 32,
+  "armor_lvl": 5,
+  "mr": 30,
+  "mr_lvl": 1.45,
+  "as": 0.638,
+  "as_pct_lvl": 3.22,
+  "ms": 335,
+  "range": 525
+ },
+ {
+  "key": "Vladimir",
+  "id": 8,
+  "name": "猩红收割者",
+  "short": "弗拉基米尔",
+  "tags": [
+   "Mage",
+   "Fighter"
+  ],
+  "roles": [
+   "mage",
+   "fighter"
+  ],
+  "hp": 607,
+  "hp_lvl": 110,
+  "mp": 2,
+  "mp_lvl": 0,
+  "ad": 55,
+  "ad_lvl": 3,
+  "armor": 27,
+  "armor_lvl": 4.5,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 2.0,
+  "ms": 330,
+  "range": 450
+ },
+ {
+  "key": "Sona",
+  "id": 37,
+  "name": "琴瑟仙女",
+  "short": "娑娜",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "hp": 550,
+  "hp_lvl": 91,
+  "mp": 340,
+  "mp_lvl": 45,
+  "ad": 49,
+  "ad_lvl": 3,
+  "armor": 26,
+  "armor_lvl": 4.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.644,
+  "as_pct_lvl": 2.3,
+  "ms": 325,
+  "range": 550
+ },
+ {
+  "key": "Taric",
+  "id": 44,
+  "name": "瓦洛兰之盾",
+  "short": "塔里克",
+  "tags": [
+   "Support",
+   "Tank"
+  ],
+  "roles": [
+   "support",
+   "tank"
+  ],
+  "hp": 645,
+  "hp_lvl": 99,
+  "mp": 300,
+  "mp_lvl": 60,
+  "ad": 55,
+  "ad_lvl": 3.5,
+  "armor": 40,
+  "armor_lvl": 4.3,
+  "mr": 28,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 2.0,
+  "ms": 340,
+  "range": 150
+ },
+ {
+  "key": "Zac",
+  "id": 154,
+  "name": "生化魔人",
+  "short": "扎克",
+  "tags": [
+   "Tank",
+   "Fighter"
+  ],
+  "roles": [
+   "tank",
+   "fighter"
+  ],
+  "hp": 685,
+  "hp_lvl": 109,
+  "mp": 0,
+  "mp_lvl": 0,
+  "ad": 60,
+  "ad_lvl": 3.4,
+  "armor": 33,
+  "armor_lvl": 4.7,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.736,
+  "as_pct_lvl": 1.6,
+  "ms": 340,
+  "range": 175
+ },
+ {
+  "key": "Yasuo",
+  "id": 157,
+  "name": "疾风剑豪",
+  "short": "亚索",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 590,
+  "hp_lvl": 110,
+  "mp": 100,
+  "mp_lvl": 0,
+  "ad": 60,
+  "ad_lvl": 2.5,
+  "armor": 32,
+  "armor_lvl": 4.6,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.697,
+  "as_pct_lvl": 3.5,
+  "ms": 345,
+  "range": 175
+ },
+ {
+  "key": "Evelynn",
+  "id": 28,
+  "name": "痛苦之拥",
+  "short": "伊芙琳",
+  "tags": [
+   "Assassin",
+   "Mage"
+  ],
+  "roles": [
+   "assassin",
+   "mage"
+  ],
+  "hp": 642,
+  "hp_lvl": 98,
+  "mp": 315,
+  "mp_lvl": 42,
+  "ad": 61,
+  "ad_lvl": 3,
+  "armor": 37,
+  "armor_lvl": 4.7,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.667,
+  "as_pct_lvl": 2.1,
+  "ms": 335,
+  "range": 125
+ },
+ {
+  "key": "Twitch",
+  "id": 29,
+  "name": "瘟疫之源",
+  "short": "图奇",
+  "tags": [
+   "Marksman",
+   "Assassin"
+  ],
+  "roles": [
+   "marksman",
+   "assassin"
+  ],
+  "hp": 630,
+  "hp_lvl": 104,
+  "mp": 300,
+  "mp_lvl": 40,
+  "ad": 59,
+  "ad_lvl": 3.1,
+  "armor": 27,
+  "armor_lvl": 4.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.679,
+  "as_pct_lvl": 3.0,
+  "ms": 330,
+  "range": 550
+ },
+ {
+  "key": "Naafiri",
+  "id": 950,
+  "name": "百裂冥犬",
+  "short": "纳亚菲利",
+  "tags": [
+   "Assassin",
+   "Fighter"
+  ],
+  "roles": [
+   "assassin",
+   "fighter"
+  ],
+  "hp": 610,
+  "hp_lvl": 105,
+  "mp": 400,
+  "mp_lvl": 55,
+  "ad": 55,
+  "ad_lvl": 2,
+  "armor": 28,
+  "armor_lvl": 4.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.663,
+  "as_pct_lvl": 2.1,
+  "ms": 340,
+  "range": 125
+ },
+ {
+  "key": "Diana",
+  "id": 131,
+  "name": "皎月女神",
+  "short": "黛安娜",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 640,
+  "hp_lvl": 109,
+  "mp": 375,
+  "mp_lvl": 25,
+  "ad": 57,
+  "ad_lvl": 3,
+  "armor": 31,
+  "armor_lvl": 4.3,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 2.0,
+  "ms": 345,
+  "range": 150
+ },
+ {
+  "key": "Caitlyn",
+  "id": 51,
+  "name": "皮城女警",
+  "short": "凯特琳",
+  "tags": [
+   "Marksman"
+  ],
+  "roles": [
+   "marksman"
+  ],
+  "hp": 580,
+  "hp_lvl": 107,
+  "mp": 315,
+  "mp_lvl": 40,
+  "ad": 60,
+  "ad_lvl": 3.8,
+  "armor": 27,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.681,
+  "as_pct_lvl": 4.0,
+  "ms": 325,
+  "range": 650
+ },
+ {
+  "key": "Vi",
+  "id": 254,
+  "name": "皮城执法官",
+  "short": "蔚",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 655,
+  "hp_lvl": 99,
+  "mp": 295,
+  "mp_lvl": 65,
+  "ad": 63,
+  "ad_lvl": 3,
+  "armor": 30,
+  "armor_lvl": 4.7,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.644,
+  "as_pct_lvl": 2.0,
+  "ms": 340,
+  "range": 125
+ },
+ {
+  "key": "LeeSin",
+  "id": 64,
+  "name": "盲僧",
+  "short": "李青",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 645,
+  "hp_lvl": 108,
+  "mp": 200,
+  "mp_lvl": 0,
+  "ad": 66,
+  "ad_lvl": 3.7,
+  "armor": 36,
+  "armor_lvl": 4.9,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.651,
+  "as_pct_lvl": 3.0,
+  "ms": 345,
+  "range": 125
+ },
+ {
+  "key": "Viego",
+  "id": 234,
+  "name": "破败之王",
+  "short": "佛耶戈",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 630,
+  "hp_lvl": 109,
+  "mp": 0,
+  "mp_lvl": 0,
+  "ad": 57,
+  "ad_lvl": 3.5,
+  "armor": 34,
+  "armor_lvl": 4.6,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.658,
+  "as_pct_lvl": 2.75,
+  "ms": 345,
+  "range": 200
+ },
+ {
+  "key": "Warwick",
+  "id": 19,
+  "name": "祖安怒兽",
+  "short": "沃里克",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 620,
+  "hp_lvl": 99,
+  "mp": 280,
+  "mp_lvl": 35,
+  "ad": 60,
+  "ad_lvl": 2.75,
+  "armor": 33,
+  "armor_lvl": 4.4,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.638,
+  "as_pct_lvl": 2.0,
+  "ms": 335,
+  "range": 125
+ },
+ {
+  "key": "DrMundo",
+  "id": 36,
+  "name": "祖安狂人",
+  "short": "蒙多医生",
+  "tags": [
+   "Tank",
+   "Fighter"
+  ],
+  "roles": [
+   "tank",
+   "fighter"
+  ],
+  "hp": 640,
+  "hp_lvl": 103,
+  "mp": 0,
+  "mp_lvl": 0,
+  "ad": 61,
+  "ad_lvl": 2.5,
+  "armor": 32,
+  "armor_lvl": 3.7,
+  "mr": 29,
+  "mr_lvl": 2.3,
+  "as": 0.67,
+  "as_pct_lvl": 3.3,
+  "ms": 345,
+  "range": 125
+ },
+ {
+  "key": "Zeri",
+  "id": 221,
+  "name": "祖安花火",
+  "short": "泽丽",
+  "tags": [
+   "Marksman"
+  ],
+  "roles": [
+   "marksman"
+  ],
+  "hp": 600,
+  "hp_lvl": 110,
+  "mp": 250,
+  "mp_lvl": 45,
+  "ad": 56,
+  "ad_lvl": 2,
+  "armor": 24,
+  "armor_lvl": 4.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 2.0,
+  "ms": 330,
+  "range": 500
+ },
+ {
+  "key": "Akali",
+  "id": 84,
+  "name": "离群之刺",
+  "short": "阿卡丽",
+  "tags": [
+   "Assassin"
+  ],
+  "roles": [
+   "assassin"
+  ],
+  "hp": 600,
+  "hp_lvl": 119,
+  "mp": 200,
+  "mp_lvl": 0,
+  "ad": 62,
+  "ad_lvl": 3.3,
+  "armor": 23,
+  "armor_lvl": 4.7,
+  "mr": 37,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 3.2,
+  "ms": 345,
+  "range": 125
+ },
+ {
+  "key": "Ryze",
+  "id": 13,
+  "name": "符文法师",
+  "short": "瑞兹",
+  "tags": [
+   "Mage"
+  ],
+  "roles": [
+   "mage"
+  ],
+  "hp": 645,
+  "hp_lvl": 124,
+  "mp": 300,
+  "mp_lvl": 70,
+  "ad": 58,
+  "ad_lvl": 3,
+  "armor": 22,
+  "armor_lvl": 4.2,
+  "mr": 32,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 2.11,
+  "ms": 340,
+  "range": 550
+ },
+ {
+  "key": "KSante",
+  "id": 897,
+  "name": "纳祖芒荣耀",
+  "short": "奎桑提",
+  "tags": [
+   "Tank",
+   "Fighter"
+  ],
+  "roles": [
+   "tank",
+   "fighter"
+  ],
+  "hp": 625,
+  "hp_lvl": 120,
+  "mp": 320,
+  "mp_lvl": 60,
+  "ad": 64,
+  "ad_lvl": 3.5,
+  "armor": 36,
+  "armor_lvl": 5.2,
+  "mr": 30,
+  "mr_lvl": 2.1,
+  "as": 0.688,
+  "as_pct_lvl": 2.5,
+  "ms": 330,
+  "range": 150
+ },
+ {
+  "key": "Ivern",
+  "id": 427,
+  "name": "翠神",
+  "short": "艾翁",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "hp": 630,
+  "hp_lvl": 99,
+  "mp": 450,
+  "mp_lvl": 60,
+  "ad": 50,
+  "ad_lvl": 3,
+  "armor": 27,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.644,
+  "as_pct_lvl": 3.4,
+  "ms": 330,
+  "range": 475
+ },
+ {
+  "key": "Sett",
+  "id": 875,
+  "name": "腕豪",
+  "short": "瑟提",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 670,
+  "hp_lvl": 114,
+  "mp": 0,
+  "mp_lvl": 0,
+  "ad": 60,
+  "ad_lvl": 4,
+  "armor": 33,
+  "armor_lvl": 4.7,
+  "mr": 28,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 1.75,
+  "ms": 340,
+  "range": 125
+ },
+ {
+  "key": "Corki",
+  "id": 42,
+  "name": "英勇投弹手",
+  "short": "库奇",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "hp": 610,
+  "hp_lvl": 100,
+  "mp": 350,
+  "mp_lvl": 40,
+  "ad": 52,
+  "ad_lvl": 2,
+  "armor": 27,
+  "armor_lvl": 4.5,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.644,
+  "as_pct_lvl": 2.8,
+  "ms": 325,
+  "range": 550
+ },
+ {
+  "key": "Zyra",
+  "id": 143,
+  "name": "荆棘之兴",
+  "short": "婕拉",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "hp": 574,
+  "hp_lvl": 93,
+  "mp": 418,
+  "mp_lvl": 25,
+  "ad": 53,
+  "ad_lvl": 3.2,
+  "armor": 29,
+  "armor_lvl": 4.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.681,
+  "as_pct_lvl": 2.11,
+  "ms": 340,
+  "range": 575
+ },
+ {
+  "key": "Renekton",
+  "id": 58,
+  "name": "荒漠屠夫",
+  "short": "雷克顿",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 660,
+  "hp_lvl": 111,
+  "mp": 100,
+  "mp_lvl": 0,
+  "ad": 69,
+  "ad_lvl": 4.15,
+  "armor": 35,
+  "armor_lvl": 5.2,
+  "mr": 28,
+  "mr_lvl": 2.05,
+  "as": 0.665,
+  "as_pct_lvl": 2.75,
+  "ms": 345,
+  "range": 125
+ },
+ {
+  "key": "Draven",
+  "id": 119,
+  "name": "荣耀行刑官",
+  "short": "德莱文",
+  "tags": [
+   "Marksman"
+  ],
+  "roles": [
+   "marksman"
+  ],
+  "hp": 675,
+  "hp_lvl": 104,
+  "mp": 361,
+  "mp_lvl": 39,
+  "ad": 62,
+  "ad_lvl": 3.6,
+  "armor": 29,
+  "armor_lvl": 4.5,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.679,
+  "as_pct_lvl": 2.7,
+  "ms": 330,
+  "range": 550
+ },
+ {
+  "key": "Blitzcrank",
+  "id": 53,
+  "name": "蒸汽机器人",
+  "short": "布里茨",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "hp": 600,
+  "hp_lvl": 109,
+  "mp": 267,
+  "mp_lvl": 40,
+  "ad": 62,
+  "ad_lvl": 3.5,
+  "armor": 37,
+  "armor_lvl": 4.7,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 1.13,
+  "ms": 325,
+  "range": 125
+ },
+ {
+  "key": "Kaisa",
+  "id": 145,
+  "name": "虚空之女",
+  "short": "卡莎",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "hp": 640,
+  "hp_lvl": 102,
+  "mp": 345,
+  "mp_lvl": 40,
+  "ad": 59,
+  "ad_lvl": 2.6,
+  "armor": 27,
+  "armor_lvl": 4.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.644,
+  "as_pct_lvl": 1.8,
+  "ms": 335,
+  "range": 525
+ },
+ {
+  "key": "Velkoz",
+  "id": 161,
+  "name": "虚空之眼",
+  "short": "维克兹",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "hp": 590,
+  "hp_lvl": 102,
+  "mp": 469,
+  "mp_lvl": 21,
+  "ad": 55,
+  "ad_lvl": 3.1416,
+  "armor": 22,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.643,
+  "as_pct_lvl": 1.59,
+  "ms": 340,
+  "range": 525
+ },
+ {
+  "key": "Malzahar",
+  "id": 90,
+  "name": "虚空先知",
+  "short": "玛尔扎哈",
+  "tags": [
+   "Mage"
+  ],
+  "roles": [
+   "mage"
+  ],
+  "hp": 580,
+  "hp_lvl": 101,
+  "mp": 375,
+  "mp_lvl": 28,
+  "ad": 55,
+  "ad_lvl": 3,
+  "armor": 18,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 1.5,
+  "ms": 335,
+  "range": 500
+ },
+ {
+  "key": "Belveth",
+  "id": 200,
+  "name": "虚空女皇",
+  "short": "卑尔维斯",
+  "tags": [
+   "Fighter"
+  ],
+  "roles": [
+   "fighter"
+  ],
+  "hp": 610,
+  "hp_lvl": 99,
+  "mp": 0,
+  "mp_lvl": 0,
+  "ad": 60,
+  "ad_lvl": 1.5,
+  "armor": 32,
+  "armor_lvl": 4.7,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.67,
+  "as_pct_lvl": 0.0,
+  "ms": 340,
+  "range": 150
+ },
+ {
+  "key": "Chogath",
+  "id": 31,
+  "name": "虚空恐惧",
+  "short": "科加斯",
+  "tags": [
+   "Tank",
+   "Mage"
+  ],
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "hp": 644,
+  "hp_lvl": 94,
+  "mp": 270,
+  "mp_lvl": 60,
+  "ad": 69,
+  "ad_lvl": 4.2,
+  "armor": 38,
+  "armor_lvl": 4.5,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.658,
+  "as_pct_lvl": 1.44,
+  "ms": 345,
+  "range": 125
+ },
+ {
+  "key": "Khazix",
+  "id": 121,
+  "name": "虚空掠夺者",
+  "short": "卡兹克",
+  "tags": [
+   "Assassin"
+  ],
+  "roles": [
+   "assassin"
+  ],
+  "hp": 643,
+  "hp_lvl": 99,
+  "mp": 327,
+  "mp_lvl": 40,
+  "ad": 60,
+  "ad_lvl": 3.1,
+  "armor": 32,
+  "armor_lvl": 4.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.668,
+  "as_pct_lvl": 2.7,
+  "ms": 350,
+  "range": 125
+ },
+ {
+  "key": "Kassadin",
+  "id": 38,
+  "name": "虚空行者",
+  "short": "卡萨丁",
+  "tags": [
+   "Assassin",
+   "Mage"
+  ],
+  "roles": [
+   "assassin",
+   "mage"
+  ],
+  "hp": 646,
+  "hp_lvl": 119,
+  "mp": 400,
+  "mp_lvl": 87,
+  "ad": 59,
+  "ad_lvl": 3.9,
+  "armor": 21,
+  "armor_lvl": 4,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.64,
+  "as_pct_lvl": 3.7,
+  "ms": 335,
+  "range": 150
+ },
+ {
+  "key": "RekSai",
+  "id": 421,
+  "name": "虚空遁地兽",
+  "short": "雷克塞",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 600,
+  "hp_lvl": 99,
+  "mp": 100,
+  "mp_lvl": 0,
+  "ad": 58,
+  "ad_lvl": 3,
+  "armor": 35,
+  "armor_lvl": 4.5,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.667,
+  "as_pct_lvl": 2.0,
+  "ms": 340,
+  "range": 175
+ },
+ {
+  "key": "Tryndamere",
+  "id": 23,
+  "name": "蛮族之王",
+  "short": "泰达米尔",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 696,
+  "hp_lvl": 108,
+  "mp": 100,
+  "mp_lvl": 0,
+  "ad": 66,
+  "ad_lvl": 4,
+  "armor": 33,
+  "armor_lvl": 4.8,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.67,
+  "as_pct_lvl": 3.4,
+  "ms": 345,
+  "range": 175
+ },
+ {
+  "key": "Elise",
+  "id": 60,
+  "name": "蜘蛛女皇",
+  "short": "伊莉丝",
+  "tags": [
+   "Assassin",
+   "Mage"
+  ],
+  "roles": [
+   "assassin",
+   "mage"
+  ],
+  "hp": 620,
+  "hp_lvl": 109,
+  "mp": 324,
+  "mp_lvl": 50,
+  "ad": 55,
+  "ad_lvl": 3,
+  "armor": 30,
+  "armor_lvl": 4.5,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 1.75,
+  "ms": 330,
+  "range": 550
+ },
+ {
+  "key": "Pyke",
+  "id": 555,
+  "name": "血港鬼影",
+  "short": "派克",
+  "tags": [
+   "Support",
+   "Assassin"
+  ],
+  "roles": [
+   "support",
+   "assassin"
+  ],
+  "hp": 670,
+  "hp_lvl": 110,
+  "mp": 415,
+  "mp_lvl": 50,
+  "ad": 62,
+  "ad_lvl": 2,
+  "armor": 43,
+  "armor_lvl": 4.7,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.667,
+  "as_pct_lvl": 2.5,
+  "ms": 330,
+  "range": 150
+ },
+ {
+  "key": "Sylas",
+  "id": 517,
+  "name": "解脱者",
+  "short": "塞拉斯",
+  "tags": [
+   "Mage",
+   "Assassin"
+  ],
+  "roles": [
+   "mage",
+   "assassin"
+  ],
+  "hp": 600,
+  "hp_lvl": 122,
+  "mp": 400,
+  "mp_lvl": 70,
+  "ad": 61,
+  "ad_lvl": 3,
+  "armor": 29,
+  "armor_lvl": 5.2,
+  "mr": 32,
+  "mr_lvl": 2.55,
+  "as": 0.645,
+  "as_pct_lvl": 3.5,
+  "ms": 340,
+  "range": 175
+ },
+ {
+  "key": "Leblanc",
+  "id": 7,
+  "name": "诡术妖姬",
+  "short": "乐芙兰",
+  "tags": [
+   "Assassin",
+   "Mage"
+  ],
+  "roles": [
+   "assassin",
+   "mage"
+  ],
+  "hp": 598,
+  "hp_lvl": 111,
+  "mp": 400,
+  "mp_lvl": 25,
+  "ad": 55,
+  "ad_lvl": 2.2,
+  "armor": 22,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 1.5,
+  "ms": 340,
+  "range": 525
+ },
+ {
+  "key": "Darius",
+  "id": 122,
+  "name": "诺克萨斯之手",
+  "short": "德莱厄斯",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 652,
+  "hp_lvl": 114,
+  "mp": 263,
+  "mp_lvl": 58,
+  "ad": 64,
+  "ad_lvl": 5,
+  "armor": 37,
+  "armor_lvl": 5.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 1.0,
+  "ms": 340,
+  "range": 175
+ },
+ {
+  "key": "Swain",
+  "id": 50,
+  "name": "诺克萨斯统领",
+  "short": "斯维因",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "hp": 595,
+  "hp_lvl": 99,
+  "mp": 400,
+  "mp_lvl": 29,
+  "ad": 58,
+  "ad_lvl": 2.7,
+  "armor": 25,
+  "armor_lvl": 4.7,
+  "mr": 31,
+  "mr_lvl": 1.55,
+  "as": 0.625,
+  "as_pct_lvl": 2.11,
+  "ms": 330,
+  "range": 525
+ },
+ {
+  "key": "MissFortune",
+  "id": 21,
+  "name": "赏金猎人",
+  "short": "厄运小姐",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "hp": 640,
+  "hp_lvl": 103,
+  "mp": 300,
+  "mp_lvl": 40,
+  "ad": 53,
+  "ad_lvl": 2.4,
+  "armor": 25,
+  "armor_lvl": 4,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.656,
+  "as_pct_lvl": 3.0,
+  "ms": 325,
+  "range": 550
+ },
+ {
+  "key": "Teemo",
+  "id": 17,
+  "name": "迅捷斥候",
+  "short": "提莫",
+  "tags": [
+   "Marksman",
+   "Mage"
+  ],
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "hp": 615,
+  "hp_lvl": 104,
+  "mp": 334,
+  "mp_lvl": 25,
+  "ad": 54,
+  "ad_lvl": 3,
+  "armor": 24,
+  "armor_lvl": 4.95,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.69,
+  "as_pct_lvl": 3.38,
+  "ms": 330,
+  "range": 500
+ },
+ {
+  "key": "Xerath",
+  "id": 101,
+  "name": "远古巫灵",
+  "short": "泽拉斯",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "hp": 596,
+  "hp_lvl": 106,
+  "mp": 400,
+  "mp_lvl": 22,
+  "ad": 55,
+  "ad_lvl": 3,
+  "armor": 22,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 1.36,
+  "ms": 340,
+  "range": 525
+ },
+ {
+  "key": "Fiddlesticks",
+  "id": 9,
+  "name": "远古恐惧",
+  "short": "远古恐惧",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "roles": [],
+  "hp": 650,
+  "hp_lvl": 106,
+  "mp": 500,
+  "mp_lvl": 28,
+  "ad": 55,
+  "ad_lvl": 2.65,
+  "armor": 34,
+  "armor_lvl": 4.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 2.11,
+  "ms": 335,
+  "range": 480
+ },
+ {
+  "key": "Gnar",
+  "id": 150,
+  "name": "迷失之牙",
+  "short": "纳尔",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 540,
+  "hp_lvl": 79,
+  "mp": 100,
+  "mp_lvl": 0,
+  "ad": 60,
+  "ad_lvl": 3.2,
+  "armor": 32,
+  "armor_lvl": 3.7,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 6.0,
+  "ms": 335,
+  "range": 175
+ },
+ {
+  "key": "Xayah",
+  "id": 498,
+  "name": "逆羽",
+  "short": "霞",
+  "tags": [
+   "Marksman"
+  ],
+  "roles": [
+   "marksman"
+  ],
+  "hp": 630,
+  "hp_lvl": 107,
+  "mp": 340,
+  "mp_lvl": 40,
+  "ad": 60,
+  "ad_lvl": 3.5,
+  "armor": 25,
+  "armor_lvl": 4.2,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.658,
+  "as_pct_lvl": 3.9,
+  "ms": 330,
+  "range": 525
+ },
+ {
+  "key": "Veigar",
+  "id": 45,
+  "name": "邪恶小法师",
+  "short": "维迦",
+  "tags": [
+   "Mage"
+  ],
+  "roles": [
+   "mage"
+  ],
+  "hp": 580,
+  "hp_lvl": 108,
+  "mp": 490,
+  "mp_lvl": 26,
+  "ad": 52,
+  "ad_lvl": 2.7,
+  "armor": 18,
+  "armor_lvl": 5.2,
+  "mr": 32,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 2.24,
+  "ms": 340,
+  "range": 550
+ },
+ {
+  "key": "Gragas",
+  "id": 79,
+  "name": "酒桶",
+  "short": "古拉加斯",
+  "tags": [
+   "Fighter",
+   "Mage"
+  ],
+  "roles": [
+   "fighter",
+   "mage"
+  ],
+  "hp": 640,
+  "hp_lvl": 115,
+  "mp": 400,
+  "mp_lvl": 47,
+  "ad": 64,
+  "ad_lvl": 3.5,
+  "armor": 38,
+  "armor_lvl": 5,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.675,
+  "as_pct_lvl": 2.05,
+  "ms": 330,
+  "range": 125
+ },
+ {
+  "key": "Ambessa",
+  "id": 799,
+  "name": "铁血狼母",
+  "short": "安蓓萨",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 630,
+  "hp_lvl": 110,
+  "mp": 200,
+  "mp_lvl": 0,
+  "ad": 63,
+  "ad_lvl": 3,
+  "armor": 35,
+  "armor_lvl": 4.9,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 2.5,
+  "ms": 335,
+  "range": 125
+ },
+ {
+  "key": "Mordekaiser",
+  "id": 82,
+  "name": "铁铠冥魂",
+  "short": "莫德凯撒",
+  "tags": [
+   "Fighter",
+   "Mage"
+  ],
+  "roles": [
+   "fighter",
+   "mage"
+  ],
+  "hp": 645,
+  "hp_lvl": 104,
+  "mp": 0,
+  "mp_lvl": 0,
+  "ad": 61,
+  "ad_lvl": 4,
+  "armor": 37,
+  "armor_lvl": 4.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 1.0,
+  "ms": 335,
+  "range": 175
+ },
+ {
+  "key": "AurelionSol",
+  "id": 136,
+  "name": "铸星龙王",
+  "short": "奥瑞利安·索尔",
+  "tags": [
+   "Mage"
+  ],
+  "roles": [
+   "mage"
+  ],
+  "hp": 600,
+  "hp_lvl": 90,
+  "mp": 530,
+  "mp_lvl": 40,
+  "ad": 58,
+  "ad_lvl": 3.2,
+  "armor": 22,
+  "armor_lvl": 4,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 1.5,
+  "ms": 335,
+  "range": 550
+ },
+ {
+  "key": "Rell",
+  "id": 526,
+  "name": "镕铁少女",
+  "short": "芮尔",
+  "tags": [
+   "Tank",
+   "Support"
+  ],
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "hp": 620,
+  "hp_lvl": 104,
+  "mp": 320,
+  "mp_lvl": 40,
+  "ad": 55,
+  "ad_lvl": 3,
+  "armor": 30,
+  "armor_lvl": 4,
+  "mr": 28,
+  "mr_lvl": 1.8,
+  "as": 0.625,
+  "as_pct_lvl": 2.0,
+  "ms": 315,
+  "range": 175
+ },
+ {
+  "key": "Nunu",
+  "id": 20,
+  "name": "雪原双子",
+  "short": "努努和威朗普",
+  "tags": [
+   "Tank",
+   "Mage"
+  ],
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "hp": 610,
+  "hp_lvl": 90,
+  "mp": 280,
+  "mp_lvl": 42,
+  "ad": 61,
+  "ad_lvl": 3,
+  "armor": 29,
+  "armor_lvl": 4.2,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.625,
+  "as_pct_lvl": 2.25,
+  "ms": 345,
+  "range": 125
+ },
+ {
+  "key": "Camille",
+  "id": 164,
+  "name": "青钢影",
+  "short": "卡蜜尔",
+  "tags": [
+   "Fighter",
+   "Assassin"
+  ],
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "hp": 650,
+  "hp_lvl": 99,
+  "mp": 339,
+  "mp_lvl": 52,
+  "ad": 68,
+  "ad_lvl": 3.8,
+  "armor": 35,
+  "armor_lvl": 5,
+  "mr": 32,
+  "mr_lvl": 2.05,
+  "as": 0.644,
+  "as_pct_lvl": 2.5,
+  "ms": 340,
+  "range": 125
+ },
+ {
+  "key": "Janna",
+  "id": 40,
+  "name": "风暴之怒",
+  "short": "迦娜",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "hp": 570,
+  "hp_lvl": 90,
+  "mp": 360,
+  "mp_lvl": 50,
+  "ad": 47,
+  "ad_lvl": 2.5,
+  "armor": 28,
+  "armor_lvl": 4.5,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.625,
+  "as_pct_lvl": 3.0,
+  "ms": 325,
+  "range": 550
+ },
+ {
+  "key": "Thresh",
+  "id": 412,
+  "name": "魂锁典狱长",
+  "short": "锤石",
+  "tags": [
+   "Support",
+   "Tank"
+  ],
+  "roles": [
+   "support",
+   "tank"
+  ],
+  "hp": 620,
+  "hp_lvl": 120,
+  "mp": 274,
+  "mp_lvl": 44,
+  "ad": 56,
+  "ad_lvl": 2.2,
+  "armor": 33,
+  "armor_lvl": 0,
+  "mr": 30,
+  "mr_lvl": 1.55,
+  "as": 0.625,
+  "as_pct_lvl": 3.5,
+  "ms": 330,
+  "range": 450
+ },
+ {
+  "key": "Yuumi",
+  "id": 350,
+  "name": "魔法猫咪",
+  "short": "悠米",
+  "tags": [
+   "Support",
+   "Mage"
+  ],
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "hp": 500,
+  "hp_lvl": 69,
+  "mp": 440,
+  "mp_lvl": 45,
+  "ad": 49,
+  "ad_lvl": 3.1,
+  "armor": 25,
+  "armor_lvl": 4.2,
+  "mr": 25,
+  "mr_lvl": 1.1,
+  "as": 0.625,
+  "as_pct_lvl": 1.0,
+  "ms": 330,
+  "range": 425
+ },
+ {
+  "key": "Cassiopeia",
+  "id": 69,
+  "name": "魔蛇之拥",
+  "short": "卡西奥佩娅",
+  "tags": [
+   "Mage"
+  ],
+  "roles": [
+   "mage"
+  ],
+  "hp": 630,
+  "hp_lvl": 104,
+  "mp": 400,
+  "mp_lvl": 40,
+  "ad": 53,
+  "ad_lvl": 3,
+  "armor": 18,
+  "armor_lvl": 4.7,
+  "mr": 32,
+  "mr_lvl": 1.3,
+  "as": 0.647,
+  "as_pct_lvl": 1.5,
+  "ms": 328,
+  "range": 550
+ },
+ {
+  "key": "Tristana",
+  "id": 18,
+  "name": "麦林炮手",
+  "short": "崔丝塔娜",
+  "tags": [
+   "Marksman",
+   "Assassin"
+  ],
+  "roles": [
+   "marksman",
+   "assassin"
+  ],
+  "hp": 640,
+  "hp_lvl": 102,
+  "mp": 300,
+  "mp_lvl": 32,
+  "ad": 60,
+  "ad_lvl": 2.5,
+  "armor": 30,
+  "armor_lvl": 4,
+  "mr": 28,
+  "mr_lvl": 1.3,
+  "as": 0.656,
+  "as_pct_lvl": 1.5,
+  "ms": 325,
+  "range": 550
+ },
+ {
+  "key": "Annie",
+  "id": 1,
+  "name": "黑暗之女",
+  "short": "安妮",
+  "tags": [
+   "Mage",
+   "Support"
+  ],
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "hp": 560,
+  "hp_lvl": 96,
+  "mp": 418,
+  "mp_lvl": 25,
+  "ad": 50,
+  "ad_lvl": 2.65,
+  "armor": 23,
+  "armor_lvl": 4,
+  "mr": 30,
+  "mr_lvl": 1.3,
+  "as": 0.61,
+  "as_pct_lvl": 1.36,
+  "ms": 335,
+  "range": 625
+ },
+ {
+  "key": "MonkeyKing",
+  "id": 62,
+  "name": "齐天大圣",
+  "short": "孙悟空",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 610,
+  "hp_lvl": 99,
+  "mp": 330,
+  "mp_lvl": 65,
+  "ad": 66,
+  "ad_lvl": 3.5,
+  "armor": 31,
+  "armor_lvl": 4.7,
+  "mr": 28,
+  "mr_lvl": 2.05,
+  "as": 0.69,
+  "as_pct_lvl": 3.0,
+  "ms": 340,
+  "range": 175
+ },
+ {
+  "key": "Shyvana",
+  "id": 102,
+  "name": "龙血武姬",
+  "short": "希瓦娜",
+  "tags": [
+   "Fighter",
+   "Tank"
+  ],
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "hp": 665,
+  "hp_lvl": 104,
+  "mp": 100,
+  "mp_lvl": 0,
+  "ad": 66,
+  "ad_lvl": 3,
+  "armor": 38,
+  "armor_lvl": 4.55,
+  "mr": 32,
+  "mr_lvl": 1.5,
+  "as": 0.638,
+  "as_pct_lvl": 2.0,
+  "ms": 350,
+  "range": 125
+ }
+]
