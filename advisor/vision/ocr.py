@@ -51,18 +51,25 @@ def match_augment(text: str, limit: float = 0.6) -> str | None:
     return hit[0] if hit else None
 
 
-def read_cards(frame: np.ndarray, crop: tuple[float, float, float, float] = (0.15, 0.25, 0.85, 0.75)) -> list[str]:
-    """三选一卡面：裁中间区域 → OCR → 匹配海克斯名，返回去重后的名字。"""
+def read_cards(frame: np.ndarray) -> list[str]:
+    """三选一卡面：先按三张卡分别裁名字区（字更大更准），再退回整条中间带。"""
     if frame is None or getattr(frame, "size", 0) == 0:
         return []
     h, w = frame.shape[:2]
-    x0, y0, x1, y1 = crop
-    sub = frame[int(h * y0):int(h * y1), int(w * x0):int(w * x1)]
-    found = []
-    for item in read(sub):
-        name = match_augment(item["text"])
-        if name and name not in found:
-            found.append(name)
+    found: list[str] = []
+
+    def collect(img):
+        for item in read(img):
+            name = match_augment(item["text"])
+            if name and name not in found:
+                found.append(name)
+
+    # 三张卡的横向中心（比例）：左/中/右；名字条在卡片下半部
+    for cx in (0.275, 0.5, 0.725):
+        x0, x1 = int((cx - 0.11) * w), int((cx + 0.11) * w)
+        collect(frame[int(0.52 * h):int(0.70 * h), max(0, x0):min(w, x1)])
+    if len(found) < 3:
+        collect(frame[int(0.25 * h):int(0.70 * h), int(0.15 * w):int(0.85 * w)])
     return found
 
 
