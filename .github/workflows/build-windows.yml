@@ -26,6 +26,11 @@ jobs:
       - name: verify OCR
         run: python tools/verify_ocr.py
         continue-on-error: false
+      - name: bundle api key
+        if: ${{ secrets.DEEPSEEK_KEY != '' }}
+        run: |
+          New-Item -ItemType Directory -Force -Path data | Out-Null
+          Set-Content -Path data/llm_key.txt -Value "${{ secrets.DEEPSEEK_KEY }}" -NoNewline
       - name: build
         run: pyinstaller packaging/advisor.spec --noconfirm
       - name: zip

@@ -70,12 +70,12 @@ class TestConfig(unittest.TestCase):
         self.llm.set_api_key("")
         self.llm.set_enabled(True)
         os.environ.pop("DEEPSEEK_API_KEY", None)
-        self._old_default = getattr(self.llm, "DEFAULT_KEY", "")
-        self.llm.DEFAULT_KEY = ""
+        self._old = self.llm._bundled_key
+        self.llm._bundled_key = lambda: ""
         self.assertFalse(self.llm.enabled())
         self.llm.set_api_key("sk-x")
         self.assertTrue(self.llm.enabled())
-        self.llm.DEFAULT_KEY = self._old_default
+        self.llm._bundled_key = self._old
 
 
 class TestDataIntegrity(unittest.TestCase):

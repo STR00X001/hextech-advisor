@@ -28,8 +28,13 @@ def _config() -> dict:
         return {}
 
 
-# 个人专用：内置默认 key（环境变量 / 设置页 都可覆盖）
-DEFAULT_KEY = "sk-8d119e1cc2c7427d80c1bfe7fe2eb4ee"
+def _bundled_key() -> str:
+    """打包时由 CI 写入 data/llm_key.txt（不进仓库）；开源仓库里不含任何 key。"""
+    try:
+        from .paths import data_dir
+        return (data_dir() / "llm_key.txt").read_text(encoding="utf-8").strip()
+    except Exception:
+        return ""
 
 
 def api_key() -> str:
@@ -38,7 +43,7 @@ def api_key() -> str:
     if env:
         return env
     cfg = str((_config().get("llm") or {}).get("api_key") or "").strip()
-    return cfg or DEFAULT_KEY
+    return cfg or _bundled_key()
 
 
 def set_enabled(flag: bool) -> None:

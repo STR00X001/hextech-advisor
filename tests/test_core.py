@@ -384,12 +384,13 @@ class TestLLM(unittest.TestCase):
         import os
         from advisor import llm
         old_env = os.environ.pop("DEEPSEEK_API_KEY", None)
-        old_default = llm.DEFAULT_KEY
-        llm.DEFAULT_KEY = ""          # 测试时屏蔽内置 key
+        import advisor.llm as _l
+        old_bundled = _l._bundled_key
+        _l._bundled_key = lambda: ""
         try:
             self.assertFalse(llm.available())
         finally:
-            llm.DEFAULT_KEY = old_default
+            _l._bundled_key = old_bundled
             if old_env:
                 os.environ["DEEPSEEK_API_KEY"] = old_env
 

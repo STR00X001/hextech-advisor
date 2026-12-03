@@ -7,3 +7,4 @@ data/raw/
 data/raw_aramhex/
 data/effects.json
 *.log
+data/llm_key.txt
