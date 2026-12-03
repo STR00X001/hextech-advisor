@@ -55,12 +55,14 @@ class AdviceState:
     items: list[str] = field(default_factory=lambda: [""] * 6)
     augments: list[str] = field(default_factory=list)
     kda: str = "0/0/0"
+    offers: list[str] = field(default_factory=list)
     allies: list[AllyState] = field(default_factory=lambda: [AllyState() for _ in range(4)])
     enemies: list[EnemyState] = field(default_factory=lambda: [EnemyState() for _ in range(5)])
 
     def to_dict(self) -> dict:
         return {
             "champ": self.champ, "level": self.level, "kda": self.kda,
+            "offers": self.offers,
             "allies": [{"champ": a.champ, "kda": a.kda} for a in self.allies],
             "items": self.items, "augments": self.augments,
             "enemies": [{"champ": e.champ, "items": e.items, "augments": e.augments, "kda": e.kda} for e in self.enemies],
@@ -72,7 +74,7 @@ class AdviceState:
         try:
             raw = json.loads(user_file("state.json").read_text(encoding="utf-8"))
             st = cls(champ=raw.get("champ", ""), level=int(raw.get("level", 13)),
-                     kda=str(raw.get("kda") or "0/0/0"),
+                     kda=str(raw.get("kda") or "0/0/0"), offers=list(raw.get("offers") or []),
                      items=list(raw.get("items") or [""] * 6), augments=list(raw.get("augments") or []))
             for i, a in enumerate((raw.get("allies") or [])[:4]):
                 st.allies[i] = AllyState(champ=a.get("champ", ""), kda=a.get("kda", "0/0/0"))
@@ -490,11 +492,12 @@ class Overlay:
 
 
 class Panel:
-    def __init__(self, root: tk.Tk, state: AdviceState, overlay: Overlay, on_change=None):
+    def __init__(self, root: tk.Tk, state: AdviceState, overlay: Overlay, on_change=None, on_scan=None):
         self.root = root
         self.state = state
         self.overlay = overlay
         self.on_change = on_change or (lambda: None)
+        self.on_scan = on_scan or (lambda: None)
         self.win = tk.Toplevel(root)
         self.win.title("海克斯助手 · 登记")
         self.win.geometry("980x720")
@@ -728,6 +731,33 @@ class Panel:
         llm.set_enabled(on)
         self.overlay.set_status("AI 解读：" + ("开" if on else "关"), OK if on else DIM)
 
+    def apply_ocr(self, res: dict) -> None:
+        st = self.state
+        kind = res.get("kind")
+        if kind == "cards" and res.get("cards"):
+            st.offers = list(res["cards"])[:3]
+            self.overlay.set_offers(st.offers)
+            self.overlay.set_status("识别到三选一：" + "、".join(st.offers), OK)
+        elif kind == "loading" and res.get("allies"):
+            allies, enemies = res.get("allies", []), res.get("enemies", [])
+            if allies:
+                st.champ = allies[0]
+            for i, n in enumerate(allies[1:5]):
+                st.allies[i].champ = n
+            for i, n in enumerate(enemies[:5]):
+                st.enemies[i].champ = n
+            self.overlay.set_status(f"读条识别：我方 {len(allies)} / 对面 {len(enemies)}", OK)
+        elif kind == "champselect" and res.get("allies"):
+            st.champ = res["allies"][0]
+            for i, n in enumerate(res["allies"][1:5]):
+                st.allies[i].champ = n
+            self.overlay.set_status("选人识别：我方 " + "、".join(res["allies"]), OK)
+        else:
+            self.overlay.set_status("没识别到内容（OCR 不可用或画面不对）", DIM)
+            return
+        self._load_state()
+        self._changed()
+
     def _set_band(self) -> None:
         stat.set_band(self.band_cb.get())
         self.overlay.refresh()
@@ -805,6 +835,8 @@ class Panel:
         self.enemy_line = tk.Entry(quick, bg="#151a24", fg=FG, insertbackground=FG, bd=0,
                                    highlightthickness=1, highlightbackground="#242838", width=46)
         self.enemy_line.pack(side="left", padx=6)
+        tk.Button(quick, text="扫描画面", command=self.on_scan, bg="#2a3348", fg=FG, bd=0,
+                  padx=10, activebackground="#3a4560", activeforeground=FG).pack(side="left", padx=(6, 0))
         tk.Button(quick, text="填入", command=self.fill_enemies, bg="#1d2333", fg=FG, bd=0,
                   padx=10, activebackground="#2a3348",
                   activeforeground=FG).pack(side="left")

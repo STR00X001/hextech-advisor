@@ -383,12 +383,15 @@ class TestLLM(unittest.TestCase):
     def test_available_needs_key(self):
         import os
         from advisor import llm
-        old = os.environ.pop("DEEPSEEK_API_KEY", None)
+        old_env = os.environ.pop("DEEPSEEK_API_KEY", None)
+        old_default = llm.DEFAULT_KEY
+        llm.DEFAULT_KEY = ""          # 测试时屏蔽内置 key
         try:
             self.assertFalse(llm.available())
         finally:
-            if old:
-                os.environ["DEEPSEEK_API_KEY"] = old
+            llm.DEFAULT_KEY = old_default
+            if old_env:
+                os.environ["DEEPSEEK_API_KEY"] = old_env
 
 
 class TestLayout(unittest.TestCase):

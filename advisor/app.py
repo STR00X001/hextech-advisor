@@ -17,7 +17,7 @@ from pathlib import Path
 
 from . import review, timeline, ui
 from .live import LiveEngine, Snapshot
-from .vision import capture, keys
+from .vision import capture, keys, ocr, pipeline
 from .vision import screens
 from .vision.death import DeathConfig, DeathDetector
 
@@ -97,6 +97,11 @@ class Watcher(threading.Thread):
             # 计分板和商店视觉上都像「深色面板」，用 Tab 键状态仲裁
             if kind == "scoreboard" and not keys.tab_down():
                 kind = "dead" if state.features.get("purple", 0) >= 0.30 else "shop"
+            if kind != self.prev_kind and kind in ("cards", "loading", "champselect") and ocr.available():
+                try:
+                    self.q.put(("ocr", pipeline.scan(frame, kind)))
+                except Exception:
+                    pass
             if kind != self.prev_kind:
                 if kind == "cards":
                     self.q.put(("cards", now))
@@ -204,10 +209,19 @@ class App:
                         tuple((e.champ, tuple(e.items), tuple(e.augments)) for e in st.enemies),
                         offer)
 
+    def scan_now(self) -> None:
+        frame = capture.grab()
+        if frame is None:
+            self.overlay.set_status("拿不到画面", ui.WARN)
+            return
+        kind = screens.classify(frame).kind
+        res = pipeline.scan(frame, kind)
+        self._handle("ocr", res)
+
     def open_panel(self) -> None:
         if self.panel is None:
             self.panel = ui.Panel(self.root, self.state, self.overlay,
-                                  on_change=self.live.mark_dirty)
+                                  on_change=self.live.mark_dirty, on_scan=self.scan_now)
             self.panel._bind_controls()
         self.panel.show()
         self.live.mark_dirty()
@@ -261,6 +275,12 @@ class App:
                     self.overlay.show(f"Lv{lv} · 海克斯已选完，不用再按 Tab（看面板就够）", ui.OK)
                 else:
                     self.overlay.show("已复活 · 按 Tab 看对面 → 点「登记」", ui.OK)
+        elif kind == "ocr":
+            if self.panel is not None:
+                self.panel.apply_ocr(payload)
+            else:
+                self.overlay.set_status(f"识别结果：{payload.get('kind')}", ui.ACCENT)
+            self.session.log("ocr", kind=payload.get("kind"))
         elif kind == "live":
             self.overlay.render(payload)
             if self.panel is not None:
