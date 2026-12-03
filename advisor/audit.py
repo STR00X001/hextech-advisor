@@ -71,7 +71,7 @@ def scan() -> dict:
                 text = f.read_text(encoding="utf-8")
             except Exception:
                 continue
-            rel = str(f.relative_to(ROOT))
+            rel = f.relative_to(ROOT).as_posix()
             for needle, why in FORBIDDEN.items():
                 if needle in text and needle not in NETWORK_ALLOWED.get(rel, set()):
                     hits.append({"file": rel, "api": needle, "why": why})

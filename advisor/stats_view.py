@@ -61,7 +61,7 @@ def hero_stat(hero_id: int | None) -> HeroStat | None:
 @lru_cache(maxsize=1)
 def _hero_augments() -> dict:
     try:
-        return json.loads((DATA / "raw_aramhex" / "hero_augments.json").read_text(encoding="utf-8"))
+        return json.loads((DATA / "hero_augments.json").read_text(encoding="utf-8"))
     except Exception:
         return {}
 
@@ -69,7 +69,7 @@ def _hero_augments() -> dict:
 @lru_cache(maxsize=1)
 def _augment_names() -> dict[str, str]:
     try:
-        raw = json.loads((DATA / "raw_aramhex" / "augments.json").read_text(encoding="utf-8"))
+        raw = json.loads((DATA / "augment_meta.json").read_text(encoding="utf-8"))
         return {str(k): (v or {}).get("name", "") for k, v in raw.items()}
     except Exception:
         return {}

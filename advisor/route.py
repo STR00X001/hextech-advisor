@@ -22,14 +22,14 @@ from . import synergy
 
 from .paths import data_dir
 
-RAW = data_dir() / "raw_aramhex"
+DATA = data_dir()
 SHRINK = 800.0        # 经验贝叶斯收缩系数：样本越少越靠近英雄基线
 
 
 @lru_cache(maxsize=1)
 def _raw() -> dict:
     try:
-        return json.loads((RAW / "hero_augments.json").read_text(encoding="utf-8"))
+        return json.loads((DATA / "hero_augments.json").read_text(encoding="utf-8"))
     except Exception:
         return {}
 
@@ -37,7 +37,7 @@ def _raw() -> dict:
 @lru_cache(maxsize=1)
 def _meta() -> dict:
     try:
-        return json.loads((RAW / "augments.json").read_text(encoding="utf-8"))
+        return json.loads((DATA / "augment_meta.json").read_text(encoding="utf-8"))
     except Exception:
         return {}
 
